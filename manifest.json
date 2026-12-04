@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 14,
+  "revision": 16,
   "released": "2026-12-04",
   "game": {
     "patch": "0.5.5"
@@ -67,12 +67,12 @@
     "layouts-act3": {
       "type": "layouts",
       "path": "layouts-act3.json",
-      "sha256": "7d21bd67cbd3135775211641674350ad4f5c6788ddb9a4b5e7ee37d437373530"
+      "sha256": "1eecc87a61eb46762bbc802342a71f93e4f0891632845301a86d03d7a0f1e664"
     },
     "layouts-act1": {
       "type": "layouts",
       "path": "layouts-act1.json",
-      "sha256": "ef606800c1d472553477df558f48021f66c6d75d04dbb091d268f55bd708c1b6"
+      "sha256": "99320fbc07151bcd6de326e6467b066c3ee47839b494de9abf9efdb0b8eb8268"
     },
     "layouts-act2": {
       "type": "layouts",
