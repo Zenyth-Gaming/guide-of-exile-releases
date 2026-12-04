@@ -1,5 +1,5 @@
 {
- "_hinweis": "Regeln von oben nach unten; im Spiel gewinnt der erste passende Block. Preise in Exalted Orbs, skaliert mit phaseSettings.priceFactor und der Strenge in der App (0 = 0,25x … 4 = 4x). Preisregeln gelten nur für die genannten Klassen; Items anderer Klassen fallen sicher zu den späteren Regeln durch.",
+ "_hinweis": "Regeln von oben nach unten; im Spiel gewinnt der erste passende Block. Preise in Exalted Orbs, skaliert mit phaseSettings.priceFactor und der Strenge in der App (0 = 0,25x … 4 = 4x). Preisregeln gelten nur für die genannten Klassen; Items anderer Klassen fallen sicher zu den späteren Regeln durch. Stile: label = Name in der App (de/en). sound = eingebauter Spielsound [1..16, Lautstärke 0..300]; customSound = [\"goe:<id>\", Lautstärke] für einen mitgelieferten Sound der App (app/sounds.mjs). In der App kann jeder Stil geändert werden (Farben, Größe, Sound, Lichtstrahl, Minimap-Icon); diese Änderungen liegen in der config des Spielers und überleben Inhalts-Updates.",
  "phaseSettings": {
   "campaign-early": {
    "priceFactor": 0.2
@@ -7,16 +7,22 @@
   "campaign-late": {
    "priceFactor": 0.5
   },
-  "endgame-early": {
+  "maps-early": {
    "priceFactor": 1
   },
-  "endgame-late": {
-   "priceFactor": 2
+  "maps-mid": {
+   "priceFactor": 1.5
+  },
+  "maps-late": {
+   "priceFactor": 2.5
   }
  },
  "styles": {
   "quest": {
-   "label": "Quest",
+   "label": {
+    "de": "Questitems",
+    "en": "Quest items"
+   },
    "size": 40,
    "text": [
     74,
@@ -40,7 +46,10 @@
    ]
   },
   "unique-s": {
-   "label": "Unique S",
+   "label": {
+    "de": "Unique S (sehr wertvoll)",
+    "en": "Unique S (very valuable)"
+   },
    "size": 45,
    "text": [
     255,
@@ -69,7 +78,10 @@
    ]
   },
   "unique-a": {
-   "label": "Unique A",
+   "label": {
+    "de": "Unique A (wertvoll)",
+    "en": "Unique A (valuable)"
+   },
    "size": 42,
    "text": [
     175,
@@ -98,7 +110,10 @@
    ]
   },
   "unique": {
-   "label": "Unique",
+   "label": {
+    "de": "Unique",
+    "en": "Unique"
+   },
    "size": 38,
    "text": [
     175,
@@ -124,7 +139,10 @@
    ]
   },
   "currency-s": {
-   "label": "Currency S",
+   "label": {
+    "de": "Currency S (Divine-Klasse)",
+    "en": "Currency S (divine class)"
+   },
    "size": 45,
    "text": [
     255,
@@ -153,7 +171,10 @@
    ]
   },
   "currency-a": {
-   "label": "Currency A",
+   "label": {
+    "de": "Currency A",
+    "en": "Currency A"
+   },
    "size": 45,
    "text": [
     255,
@@ -182,7 +203,10 @@
    ]
   },
   "currency-b": {
-   "label": "Currency B",
+   "label": {
+    "de": "Currency B",
+    "en": "Currency B"
+   },
    "size": 42,
    "text": [
     0,
@@ -212,7 +236,10 @@
    ]
   },
   "currency-c": {
-   "label": "Currency C",
+   "label": {
+    "de": "Currency C",
+    "en": "Currency C"
+   },
    "size": 38,
    "text": [
     255,
@@ -236,7 +263,10 @@
    ]
   },
   "currency": {
-   "label": "Currency",
+   "label": {
+    "de": "Currency (ohne Preis)",
+    "en": "Currency (unpriced)"
+   },
    "size": 34,
    "text": [
     200,
@@ -255,7 +285,10 @@
    ]
   },
   "gold": {
-   "label": "Gold",
+   "label": {
+    "de": "Gold",
+    "en": "Gold"
+   },
    "size": 32,
    "text": [
     255,
@@ -264,7 +297,10 @@
    ]
   },
   "gem": {
-   "label": "Gem",
+   "label": {
+    "de": "Gems",
+    "en": "Gems"
+   },
    "size": 40,
    "text": [
     20,
@@ -290,7 +326,10 @@
    ]
   },
   "waystone-high": {
-   "label": "Waystone 11+",
+   "label": {
+    "de": "Waystone ab Tier 11",
+    "en": "Waystone tier 11+"
+   },
    "size": 42,
    "text": [
     255,
@@ -319,7 +358,10 @@
    ]
   },
   "waystone": {
-   "label": "Waystone",
+   "label": {
+    "de": "Waystone",
+    "en": "Waystone"
+   },
    "size": 38,
    "text": [
     205,
@@ -343,7 +385,10 @@
    ]
   },
   "endgame": {
-   "label": "Endgame",
+   "label": {
+    "de": "Endgame-Items",
+    "en": "Endgame items"
+   },
    "size": 38,
    "text": [
     185,
@@ -369,7 +414,10 @@
    ]
   },
   "rare-jewel": {
-   "label": "Rare Schmuck",
+   "label": {
+    "de": "Rare Schmuck",
+    "en": "Rare jewellery"
+   },
    "size": 38,
    "text": [
     255,
@@ -393,7 +441,10 @@
    ]
   },
   "rare": {
-   "label": "Rare",
+   "label": {
+    "de": "Rare (Kampagne)",
+    "en": "Rare (campaign)"
+   },
    "size": 36,
    "text": [
     255,
@@ -407,7 +458,10 @@
    ]
   },
   "rare-small": {
-   "label": "Rare klein",
+   "label": {
+    "de": "Rare (Endgame)",
+    "en": "Rare (endgame)"
+   },
    "size": 30,
    "text": [
     255,
@@ -416,7 +470,10 @@
    ]
   },
   "flask": {
-   "label": "Flask/Charm",
+   "label": {
+    "de": "Flask/Charm",
+    "en": "Flask/charm"
+   },
    "size": 32,
    "text": [
     255,
@@ -430,7 +487,10 @@
    ]
   },
   "magic": {
-   "label": "Magic",
+   "label": {
+    "de": "Magic",
+    "en": "Magic"
+   },
    "size": 32,
    "text": [
     136,
@@ -439,7 +499,10 @@
    ]
   },
   "normal": {
-   "label": "Normal",
+   "label": {
+    "de": "Normal",
+    "en": "Normal"
+   },
    "size": 30,
    "text": [
     200,
@@ -448,7 +511,10 @@
    ]
   },
   "socketed": {
-   "label": "Sockel/Qualität",
+   "label": {
+    "de": "Sockel/Qualität",
+    "en": "Sockets/quality"
+   },
    "size": 34,
    "text": [
     220,
@@ -545,7 +611,8 @@
     }
    ],
    "hideBelow": [
-    "endgame-late"
+    "maps-mid",
+    "maps-late"
    ],
    "match": {
     "class": [
@@ -565,11 +632,11 @@
    "kind": "static",
    "action": "hide",
    "label": {
-    "de": "Kleine Goldhaufen im späten Endgame",
-    "en": "Small gold piles in late endgame"
+    "de": "Kleine Goldhaufen ab Tier-11-Maps",
+    "en": "Small gold piles in tier 11+ maps"
    },
    "phases": [
-    "endgame-late"
+    "maps-late"
    ],
    "minStrictness": 3,
    "match": {
@@ -644,6 +711,44 @@
     ]
    },
    "style": "gem"
+  },
+  {
+   "id": "waystone-low-late",
+   "kind": "static",
+   "action": "hide",
+   "label": {
+    "de": "Waystones unter Tier 10 ab Tier-11-Maps",
+    "en": "Waystones below tier 10 in tier 11+ maps"
+   },
+   "phases": [
+    "maps-late"
+   ],
+   "minStrictness": 2,
+   "match": {
+    "class": [
+     "Waystones"
+    ],
+    "waystoneTier": "< 10"
+   }
+  },
+  {
+   "id": "waystone-low-mid",
+   "kind": "static",
+   "action": "hide",
+   "label": {
+    "de": "Waystones unter Tier 5 in Tier-6–10-Maps (streng)",
+    "en": "Waystones below tier 5 in tier 6–10 maps (strict)"
+   },
+   "phases": [
+    "maps-mid"
+   ],
+   "minStrictness": 3,
+   "match": {
+    "class": [
+     "Waystones"
+    ],
+    "waystoneTier": "< 5"
+   }
   },
   {
    "id": "waystone-high",
@@ -742,11 +847,11 @@
    "kind": "static",
    "action": "hide",
    "label": {
-    "de": "Rare Ausrüstung im späten Endgame (nur sehr streng)",
-    "en": "Rare gear in late endgame (very strict only)"
+    "de": "Rare Ausrüstung ab Tier-11-Maps (nur sehr streng)",
+    "en": "Rare gear in tier 11+ maps (very strict only)"
    },
    "phases": [
-    "endgame-late"
+    "maps-late"
    ],
    "minStrictness": 4,
    "match": {
@@ -823,8 +928,9 @@
     "en": "Rare gear in the endgame"
    },
    "phases": [
-    "endgame-early",
-    "endgame-late"
+    "maps-early",
+    "maps-mid",
+    "maps-late"
    ],
    "match": {
     "rarity": [
@@ -862,8 +968,9 @@
     "en": "White and blue flasks/charms in the endgame"
    },
    "phases": [
-    "endgame-early",
-    "endgame-late"
+    "maps-early",
+    "maps-mid",
+    "maps-late"
    ],
    "minStrictness": 2,
    "match": {
@@ -905,8 +1012,9 @@
     "en": "White and blue gear in the endgame"
    },
    "phases": [
-    "endgame-early",
-    "endgame-late"
+    "maps-early",
+    "maps-mid",
+    "maps-late"
    ],
    "minStrictness": 1,
    "match": {

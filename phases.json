@@ -1,5 +1,5 @@
 {
-  "_hinweis": "levelRange ist das Gebietslevel (AreaLevel). Der Lootfilter schaltet daran automatisch um, ohne Dateiwechsel. Grenzen für Patch 0.5.5: Kampagne bis Gebietslevel 64, Waystones ab 65 (Tier 1). Für 1.0 (11.12.2026) neu prüfen.",
+  "_hinweis": "levelRange ist das Gebietslevel (AreaLevel). Der Auto-Filter schaltet daran von selbst um, zusätzlich schreibt die App pro Phase eine feste Datei GuideOfExile-<Nr>-<id>.filter. Waystone-Tier + 64 = Gebietslevel (poe2wiki 'List of waystones': T1 = 65, T15 = 79, T16 = 80). Kampagnengrenzen für Patch 0.5.5: Kampagne bis Gebietslevel 64. Für 1.0 (11.12.2026, 6 Akte) neu prüfen.",
   "phases": [
     {
       "id": "campaign-early",
@@ -32,29 +32,44 @@
       ]
     },
     {
-      "id": "endgame-early",
+      "id": "maps-early",
       "name": {
-        "de": "Endgame: Waystone Tier 1–10",
-        "en": "Endgame: Waystone tier 1–10"
+        "de": "Maps: Tier 1–5",
+        "en": "Maps: tier 1–5"
       },
       "description": {
-        "de": "Atlas freischalten. Weiße und blaue Ausrüstung ist fast wertlos und wird ausgeblendet, Currency und Fortschrittsitems bleiben.",
-        "en": "Unlock the Atlas. White and blue gear is almost worthless and hidden; currency and progression items stay."
+        "de": "Atlas freischalten. Weiße und blaue Ausrüstung ist fast wertlos und wird ausgeblendet; Currency, Waystones und Fortschrittsitems bleiben.",
+        "en": "Unlock the Atlas. White and blue gear is almost worthless and hidden; currency, waystones and progression items stay."
       },
       "levelRange": [
         65,
+        69
+      ]
+    },
+    {
+      "id": "maps-mid",
+      "name": {
+        "de": "Maps: Tier 6–10",
+        "en": "Maps: tier 6–10"
+      },
+      "description": {
+        "de": "Höhere Preisschwellen. Billigste Currency wird nach Marktpreis ausgeblendet, ab Strenge 3 auch Waystones unter Tier 5.",
+        "en": "Higher price thresholds. The cheapest currency is hidden by market price, from strictness 3 also waystones below tier 5."
+      },
+      "levelRange": [
+        70,
         74
       ]
     },
     {
-      "id": "endgame-late",
+      "id": "maps-late",
       "name": {
-        "de": "Endgame: Farming ab Tier 11",
-        "en": "Endgame: farming from tier 11"
+        "de": "Maps: ab Tier 11",
+        "en": "Maps: tier 11+"
       },
       "description": {
-        "de": "Nur noch, was sich lohnt. Billige Currency wird nach aktuellen Marktpreisen ausgeblendet.",
-        "en": "Only what is worth it. Cheap currency is hidden based on current market prices."
+        "de": "Nur noch, was sich lohnt. Billige Currency und Waystones unter Tier 10 verschwinden, je nach Strenge auch kleines Gold und Rare-Ausrüstung.",
+        "en": "Only what is worth it. Cheap currency and waystones below tier 10 disappear, depending on strictness also small gold and rare gear."
       },
       "levelRange": [
         75,
