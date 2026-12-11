@@ -1,5 +1,10 @@
 {
- "_hinweis": "Regeln von oben nach unten; im Spiel gewinnt der erste passende Block. Preise in Exalted Orbs, skaliert mit phaseSettings.priceFactor und der Strenge in der App (0 = 0,25x … 4 = 4x). Preisregeln gelten nur für die genannten Klassen; Items anderer Klassen fallen sicher zu den späteren Regeln durch. Stile: label = Name in der App (de/en). sound = eingebauter Spielsound [1..16, Lautstärke 0..300]; Sounds wie NeverSink/FilterBlade (Lenny 11.12.: Standard-Spielsounds, eigene App-Sounds aus): 6 = Top-Drop, 1 = sehr wertvoll, 2 = wertvoll (Currency, Gems, Fragmente), 3 = Uniques/Chance/Unbekanntes, 4 = Waystones, 5 = hohe Waystones, alle mit Lautstärke 300. In der App kann jeder Stil geändert werden (Farben, Größe, Sound, Lichtstrahl, Minimap-Icon); diese Änderungen liegen in der config des Spielers und überleben Inhalts-Updates. Seit App 0.4.5: match darf bei static-Regeln eine Liste sein (ein Block pro Eintrag); areaLevel (\"<= 64\", \">= 15\") schränkt eine Regel innerhalb der Phase weiter ein; baseTypeContains schreibt BaseType ohne == (Teilname, z. B. \"Lesser\"). Der Spieler kann in der App jede Regel pro Phase an- und ausschalten (config filter.rulePhases), die Preisschwelle pro Phase ändern (filter.priceFactors) und eigene Ausnahmen für einzelne Items anlegen (filter.custom); deshalb Regel-IDs stabil halten. Analyse der 1.0-Regeln: Claude Doc 'Lootfilter 1.0: Was in welcher Phase sichtbar ist'. Uniques: billige werden ab Strenge 2 in allen Phasen ausgeblendet (Lenny 11.12.). cautiousUntil = Ligastart + 24 h (Start 11.12. 19:00 UTC); bis dahin gilt nur als billig, was unter cautiousFactor x der untersten Stufe liegt, Grenzfälle bleiben sichtbar. cheapMinListings = nur bei genug Angeboten auf poe.ninja, sonst bleibt es normal sichtbar.",
+ "_hinweis": "Regeln von oben nach unten; im Spiel gewinnt der erste passende Block. Preise in Exalted Orbs, skaliert mit phaseSettings.priceFactor und der Strenge in der App (0 = 0,25x … 4 = 4x). Preisregeln gelten nur für die genannten Klassen; Items anderer Klassen fallen sicher zu den späteren Regeln durch. Stile: label = Name in der App (de/en). sound = eingebauter Spielsound [1..16, Lautstärke 0..300]; Sounds wie NeverSink/FilterBlade (Lenny 11.12.: Standard-Spielsounds, eigene App-Sounds aus): 6 = Top-Drop, 1 = sehr wertvoll, 2 = wertvoll (Currency, Gems, Fragmente), 3 = Uniques/Chance/Unbekanntes, 4 = Waystones, 5 = hohe Waystones, alle mit Lautstärke 300. In der App kann jeder Stil geändert werden (Farben, Größe, Sound, Lichtstrahl, Minimap-Icon); diese Änderungen liegen in der config des Spielers und überleben Inhalts-Updates. Seit App 0.4.5: match darf bei static-Regeln eine Liste sein (ein Block pro Eintrag); areaLevel (\"<= 64\", \">= 15\") schränkt eine Regel innerhalb der Phase weiter ein; baseTypeContains schreibt BaseType ohne == (Teilname, z. B. \"Lesser\"). Der Spieler kann in der App jede Regel pro Phase an- und ausschalten (config filter.rulePhases), die Preisschwelle pro Phase ändern (filter.priceFactors) und eigene Ausnahmen für einzelne Items anlegen (filter.custom); deshalb Regel-IDs stabil halten. Analyse der 1.0-Regeln: Claude Doc 'Lootfilter 1.0: Was in welcher Phase sichtbar ist'. Uniques: billige werden ab Strenge 2 in allen Phasen ausgeblendet (Lenny 11.12.). cautiousUntil = Ligastart + 24 h (Start 11.12. 19:00 UTC); bis dahin gilt nur als billig, was unter cautiousFactor x der untersten Stufe liegt, Grenzfälle bleiben sichtbar. cheapMinListings = nur bei genug Angeboten auf poe.ninja, sonst bleibt es normal sichtbar. Filter-Modus NeverSink (Standard ab App 0.4.10): vor NeverSinks Filter (neversink.json) stehen nur eigene Ausnahmen, der Build und die Regeln aus neverSinkOverlay (Live-Preise); alles andere entscheidet NeverSink. Die übrigen Regeln gelten im Modus \"Eigenes Regelwerk\".",
+ "neverSinkOverlay": [
+  "unique-price",
+  "chance-price",
+  "currency-price"
+ ],
  "phaseSettings": {
   "campaign-early": {
    "priceFactor": 0.2
@@ -16,6 +21,18 @@
   "maps-late": {
    "priceFactor": 2.5
   }
+ },
+ "worthTheClick": {
+  "_hinweis": "Nur wenn der Spieler seinen Ertrag (Ex pro Stunde) einträgt: Items unter Ertrag × Sekunden / 3600 werden in diesen Phasen ausgeblendet, wo die Preisregel ausblendet. Sekunden = geschätzte Zeit für Aufheben und Verkaufen: Currency über die Börse etwa 3 s, ein Unique über Trade etwa 60 s.",
+  "seconds": {
+   "items": 3,
+   "uniqueBases": 60
+  },
+  "phases": [
+   "maps-early",
+   "maps-mid",
+   "maps-late"
+  ]
  },
  "styles": {
   "quest": {
@@ -743,6 +760,208 @@
     "Cyan",
     "Diamond"
    ]
+  },
+  "rare-top": {
+   "label": {
+    "de": "Rare: sehr gute Mods",
+    "en": "Rare: very good mods"
+   },
+   "size": 42,
+   "text": [
+    255,
+    255,
+    119
+   ],
+   "border": [
+    255,
+    255,
+    119
+   ],
+   "background": [
+    70,
+    55,
+    0
+   ],
+   "sound": [
+    2,
+    300
+   ],
+   "beam": "Yellow",
+   "beamTemp": true,
+   "icon": [
+    1,
+    "Yellow",
+    "Diamond"
+   ]
+  },
+  "rare-good": {
+   "label": {
+    "de": "Rare: gute Basis oder Mods",
+    "en": "Rare: good base or mods"
+   },
+   "size": 38,
+   "text": [
+    255,
+    255,
+    119
+   ],
+   "border": [
+    190,
+    190,
+    80
+   ],
+   "background": [
+    35,
+    35,
+    0
+   ],
+   "icon": [
+    2,
+    "Yellow",
+    "Diamond"
+   ]
+  },
+  "craft-top": {
+   "label": {
+    "de": "Crafting-Basis (Top)",
+    "en": "Crafting base (top)"
+   },
+   "size": 42,
+   "text": [
+    255,
+    255,
+    255
+   ],
+   "border": [
+    255,
+    255,
+    255
+   ],
+   "background": [
+    70,
+    70,
+    70
+   ],
+   "sound": [
+    1,
+    300
+   ],
+   "beam": "White",
+   "beamTemp": true,
+   "icon": [
+    1,
+    "White",
+    "Pentagon"
+   ]
+  },
+  "craft": {
+   "label": {
+    "de": "Crafting-Basis",
+    "en": "Crafting base"
+   },
+   "size": 36,
+   "text": [
+    230,
+    230,
+    230
+   ],
+   "border": [
+    160,
+    160,
+    160
+   ],
+   "background": [
+    30,
+    30,
+    30
+   ],
+   "icon": [
+    2,
+    "White",
+    "Pentagon"
+   ]
+  },
+  "exotic": {
+   "label": {
+    "de": "Besondere Basis / Übers-Maximum",
+    "en": "Exotic base / over max"
+   },
+   "size": 42,
+   "text": [
+    255,
+    255,
+    255
+   ],
+   "border": [
+    255,
+    150,
+    0
+   ],
+   "background": [
+    60,
+    30,
+    0
+   ],
+   "sound": [
+    3,
+    300
+   ],
+   "beam": "Orange",
+   "beamTemp": true,
+   "icon": [
+    1,
+    "Orange",
+    "Hexagon"
+   ]
+  },
+  "gem-top": {
+   "label": {
+    "de": "Gem Stufe 20 / Top-Lineage",
+    "en": "Gem level 20 / top lineage"
+   },
+   "size": 45,
+   "text": [
+    20,
+    240,
+    240
+   ],
+   "border": [
+    255,
+    255,
+    255
+   ],
+   "background": [
+    8,
+    60,
+    70
+   ],
+   "sound": [
+    6,
+    300
+   ],
+   "beam": "Cyan",
+   "icon": [
+    0,
+    "Cyan",
+    "Triangle"
+   ]
+  },
+  "gem-low": {
+   "label": {
+    "de": "Gem (niedrige Stufe)",
+    "en": "Gem (low level)"
+   },
+   "size": 32,
+   "text": [
+    20,
+    240,
+    240
+   ],
+   "border": [
+    20,
+    120,
+    120
+   ]
   }
  },
  "rules": [
@@ -870,6 +1089,128 @@
     ]
    },
    "style": "chance"
+  },
+  {
+   "id": "exotic-bases",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Besondere Basen (NeverSink-Liste) und Münzen",
+    "en": "Exotic bases (NeverSink list) and coins"
+   },
+   "match": [
+    {
+     "rarity": [
+      "Normal",
+      "Magic",
+      "Rare"
+     ],
+     "baseTypeList": [
+      "exoticbases/superexoticbases",
+      "exoticbases/kalandrabases",
+      "exoticbases/pseudocrafts1",
+      "exoticbases/pseudocrafts2"
+     ]
+    },
+    {
+     "class": [
+      "Coin"
+     ]
+    }
+   ],
+   "style": "exotic"
+  },
+  {
+   "id": "exotic-over-max",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Über Maximum: Qualität ab 21 oder zusätzliche Sockel",
+    "en": "Over max: quality 21+ or extra sockets"
+   },
+   "match": [
+    {
+     "rarity": [
+      "Normal",
+      "Magic",
+      "Rare"
+     ],
+     "corrupted": false,
+     "quality": ">= 21",
+     "class": [
+      "Body Armours",
+      "Boots",
+      "Bows",
+      "Bucklers",
+      "Crest Shields",
+      "Crossbows",
+      "Daggers",
+      "Foci",
+      "Gloves",
+      "Helmets",
+      "One Hand Maces",
+      "One Hand Swords",
+      "Quarterstaves",
+      "Quivers",
+      "Sceptres",
+      "Spears",
+      "Staves",
+      "Talismans",
+      "Targes",
+      "Tower Shields",
+      "Traps",
+      "Two Hand Maces",
+      "Two Hand Swords",
+      "Wands"
+     ]
+    },
+    {
+     "rarity": [
+      "Normal",
+      "Magic",
+      "Rare"
+     ],
+     "corrupted": false,
+     "sockets": ">= 3",
+     "class": [
+      "Body Armours",
+      "Bows",
+      "Crossbows",
+      "Quarterstaves",
+      "Staves",
+      "Talismans",
+      "Two Hand Maces",
+      "Two Hand Swords"
+     ]
+    },
+    {
+     "rarity": [
+      "Normal",
+      "Magic",
+      "Rare"
+     ],
+     "corrupted": false,
+     "sockets": ">= 2",
+     "class": [
+      "Boots",
+      "Bucklers",
+      "Crest Shields",
+      "Daggers",
+      "Foci",
+      "Gloves",
+      "Helmets",
+      "One Hand Maces",
+      "One Hand Swords",
+      "Sceptres",
+      "Spears",
+      "Targes",
+      "Tower Shields",
+      "Traps",
+      "Wands"
+     ]
+    }
+   ],
+   "style": "exotic"
   },
   {
    "id": "currency-price",
@@ -1063,18 +1404,194 @@
    "style": "currency"
   },
   {
+   "id": "gems-lineage-top",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Lineage-Gems Top (NeverSink S)",
+    "en": "Top lineage gems (NeverSink S)"
+   },
+   "match": {
+    "class": [
+     "Skill Gems",
+     "Support Gems"
+    ],
+    "baseTypeList": [
+     "gems->lineage/s"
+    ]
+   },
+   "style": "gem-top"
+  },
+  {
+   "id": "uncut-gems-top",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Ungeschliffene Skill-/Spirit-Gems Stufe 20",
+    "en": "Uncut skill/spirit gems level 20"
+   },
+   "match": {
+    "gemLevel": ">= 20",
+    "baseTypeContains": [
+     "Uncut Skill Gem",
+     "Uncut Spirit Gem"
+    ]
+   },
+   "style": "gem-top"
+  },
+  {
+   "id": "uncut-gems-19",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Ungeschliffene Skill-/Spirit-Gems Stufe 19",
+    "en": "Uncut skill/spirit gems level 19"
+   },
+   "match": {
+    "gemLevel": "== 19",
+    "baseTypeContains": [
+     "Uncut Skill Gem",
+     "Uncut Spirit Gem"
+    ]
+   },
+   "style": "gem"
+  },
+  {
+   "id": "uncut-gems-progress",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Ungeschliffene Gems über der Stufe der Map (Fortschritt)",
+    "en": "Uncut gems above the map level (progression)"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": [
+    {
+     "gemLevel": "== 18",
+     "areaLevel": "<= 79",
+     "baseTypeContains": [
+      "Uncut Skill Gem",
+      "Uncut Spirit Gem"
+     ]
+    },
+    {
+     "gemLevel": "== 17",
+     "areaLevel": "<= 77",
+     "baseTypeContains": [
+      "Uncut Skill Gem",
+      "Uncut Spirit Gem"
+     ]
+    },
+    {
+     "gemLevel": "== 16",
+     "areaLevel": "<= 73",
+     "baseTypeContains": [
+      "Uncut Skill Gem",
+      "Uncut Spirit Gem"
+     ]
+    },
+    {
+     "gemLevel": "== 15",
+     "areaLevel": "<= 69",
+     "baseTypeContains": [
+      "Uncut Skill Gem",
+      "Uncut Spirit Gem"
+     ]
+    },
+    {
+     "gemLevel": "== 14",
+     "areaLevel": "<= 65",
+     "baseTypeContains": [
+      "Uncut Skill Gem",
+      "Uncut Spirit Gem"
+     ]
+    }
+   ],
+   "style": "gem"
+  },
+  {
+   "id": "uncut-gems-low-hide",
+   "kind": "static",
+   "action": "hide",
+   "label": {
+    "de": "Niedrige ungeschliffene Skill-Gems ab Tier-11-Maps (streng)",
+    "en": "Low uncut skill gems in tier 11+ maps (strict)"
+   },
+   "phases": [
+    "maps-late"
+   ],
+   "minStrictness": 3,
+   "match": {
+    "gemLevel": "<= 16",
+    "baseTypeContains": [
+     "Uncut Skill Gem"
+    ]
+   }
+  },
+  {
+   "id": "uncut-gems-maps",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Übrige ungeschliffene Gems in Maps (klein)",
+    "en": "Other uncut gems in maps (small)"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": {
+    "baseTypeContains": [
+     "Uncut Skill Gem",
+     "Uncut Support Gem",
+     "Uncut Spirit Gem"
+    ]
+   },
+   "style": "gem-low"
+  },
+  {
    "id": "uncut-gems",
    "kind": "static",
    "action": "show",
    "label": {
-    "de": "Ungeschliffene Gems",
-    "en": "Uncut gems"
+    "de": "Ungeschliffene Gems in der Kampagne",
+    "en": "Uncut gems in the campaign"
    },
    "match": {
-    "baseType": [
+    "baseTypeContains": [
      "Uncut Skill Gem",
      "Uncut Support Gem",
      "Uncut Spirit Gem"
+    ]
+   },
+   "style": "gem",
+   "phases": [
+    "campaign-early",
+    "campaign-late"
+   ]
+  },
+  {
+   "id": "gems-lineage",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Lineage-Gems (NeverSink A–C)",
+    "en": "Lineage gems (NeverSink A–C)"
+   },
+   "match": {
+    "class": [
+     "Skill Gems",
+     "Support Gems"
+    ],
+    "baseTypeList": [
+     "gems->lineage/a",
+     "gems->lineage/b",
+     "gems->lineage/c"
     ]
    },
    "style": "gem"
@@ -1335,6 +1852,170 @@
    "style": "endgame"
   },
   {
+   "id": "rare-ut-top",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Rares mit sehr guter Mod-Stufe (unidentifiziert 5)",
+    "en": "Rares with very good mod tier (unidentified 5)"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": {
+    "rarity": [
+     "Rare"
+    ],
+    "class": [
+     "Amulets",
+     "Belts",
+     "Body Armours",
+     "Boots",
+     "Bows",
+     "Bucklers",
+     "Crest Shields",
+     "Crossbows",
+     "Daggers",
+     "Foci",
+     "Gloves",
+     "Helmets",
+     "One Hand Maces",
+     "One Hand Swords",
+     "Quarterstaves",
+     "Quivers",
+     "Rings",
+     "Sceptres",
+     "Spears",
+     "Staves",
+     "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
+     "Two Hand Maces",
+     "Two Hand Swords",
+     "Wands"
+    ],
+    "unidentifiedItemTier": ">= 5"
+   },
+   "style": "rare-top"
+  },
+  {
+   "id": "rare-ut-good",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Rares mit guter Mod-Stufe (4) oder gute Basis ab Stufe 3",
+    "en": "Rares with good mod tier (4) or good base from tier 3"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": [
+    {
+     "rarity": [
+      "Rare"
+     ],
+     "class": [
+      "Amulets",
+      "Belts",
+      "Body Armours",
+      "Boots",
+      "Bows",
+      "Bucklers",
+      "Crest Shields",
+      "Crossbows",
+      "Daggers",
+      "Foci",
+      "Gloves",
+      "Helmets",
+      "One Hand Maces",
+      "One Hand Swords",
+      "Quarterstaves",
+      "Quivers",
+      "Rings",
+      "Sceptres",
+      "Spears",
+      "Staves",
+      "Talismans",
+      "Targes",
+      "Tower Shields",
+      "Traps",
+      "Two Hand Maces",
+      "Two Hand Swords",
+      "Wands"
+     ],
+     "unidentifiedItemTier": ">= 4"
+    },
+    {
+     "rarity": [
+      "Rare"
+     ],
+     "unidentifiedItemTier": ">= 3",
+     "baseTypeList": [
+      "rr/t1_top",
+      "rr/t2_top",
+      "endgame->jewellery/jt1",
+      "endgame->jewellery/jt2"
+     ]
+    }
+   ],
+   "style": "rare-good"
+  },
+  {
+   "id": "rare-base-top",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Rares auf Top-Basen mit Item-Level 82+",
+    "en": "Rares on top bases with item level 82+"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": {
+    "rarity": [
+     "Rare"
+    ],
+    "itemLevel": ">= 82",
+    "baseTypeList": [
+     "rr/t1_top",
+     "rr/t2_top"
+    ]
+   },
+   "style": "rare-good"
+  },
+  {
+   "id": "rare-base-good",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Rares auf guten Basen (NeverSink-Stufen 1–3)",
+    "en": "Rares on good bases (NeverSink tiers 1–3)"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": {
+    "rarity": [
+     "Rare"
+    ],
+    "baseTypeList": [
+     "rr/t1_top",
+     "rr/t2_top",
+     "rr/t3_top"
+    ]
+   },
+   "style": "rare"
+  },
+  {
    "id": "rare-jewellery",
    "kind": "static",
    "action": "show",
@@ -1359,13 +2040,13 @@
    "kind": "static",
    "action": "hide",
    "label": {
-    "de": "Rare Ausrüstung ab Tier-11-Maps (nur sehr streng)",
-    "en": "Rare gear in tier 11+ maps (very strict only)"
+    "de": "Übrige Rares ab Tier-11-Maps (ab Normal)",
+    "en": "Other rares in tier 11+ maps (from normal)"
    },
    "phases": [
     "maps-late"
    ],
-   "minStrictness": 4,
+   "minStrictness": 2,
    "match": {
     "rarity": [
      "Rare"
@@ -1375,19 +2056,69 @@
      "Boots",
      "Bows",
      "Bucklers",
+     "Crest Shields",
      "Crossbows",
+     "Daggers",
      "Foci",
      "Gloves",
      "Helmets",
      "One Hand Maces",
+     "One Hand Swords",
      "Quarterstaves",
      "Quivers",
      "Sceptres",
-     "Shields",
      "Spears",
      "Staves",
      "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
      "Two Hand Maces",
+     "Two Hand Swords",
+     "Wands"
+    ]
+   }
+  },
+  {
+   "id": "rare-gear-hide-mid",
+   "kind": "static",
+   "action": "hide",
+   "label": {
+    "de": "Übrige Rares in Tier-6–10-Maps (ab Streng)",
+    "en": "Other rares in tier 6–10 maps (from strict)"
+   },
+   "phases": [
+    "maps-mid"
+   ],
+   "minStrictness": 3,
+   "match": {
+    "rarity": [
+     "Rare"
+    ],
+    "class": [
+     "Body Armours",
+     "Boots",
+     "Bows",
+     "Bucklers",
+     "Crest Shields",
+     "Crossbows",
+     "Daggers",
+     "Foci",
+     "Gloves",
+     "Helmets",
+     "One Hand Maces",
+     "One Hand Swords",
+     "Quarterstaves",
+     "Quivers",
+     "Sceptres",
+     "Spears",
+     "Staves",
+     "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
+     "Two Hand Maces",
+     "Two Hand Swords",
      "Wands"
     ]
    }
@@ -1413,19 +2144,25 @@
      "Boots",
      "Bows",
      "Bucklers",
+     "Crest Shields",
      "Crossbows",
+     "Daggers",
      "Foci",
      "Gloves",
      "Helmets",
      "One Hand Maces",
+     "One Hand Swords",
      "Quarterstaves",
      "Quivers",
      "Sceptres",
-     "Shields",
      "Spears",
      "Staves",
      "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
      "Two Hand Maces",
+     "Two Hand Swords",
      "Wands"
     ]
    },
@@ -1453,19 +2190,25 @@
      "Boots",
      "Bows",
      "Bucklers",
+     "Crest Shields",
      "Crossbows",
+     "Daggers",
      "Foci",
      "Gloves",
      "Helmets",
      "One Hand Maces",
+     "One Hand Swords",
      "Quarterstaves",
      "Quivers",
      "Sceptres",
-     "Shields",
      "Spears",
      "Staves",
      "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
      "Two Hand Maces",
+     "Two Hand Swords",
      "Wands"
     ]
    },
@@ -1589,6 +2332,175 @@
    "style": "flask"
   },
   {
+   "id": "craft-eco-top",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Gefragte Crafting-Basen, Item-Level 82 (NeverSink)",
+    "en": "Sought-after crafting bases, item level 82 (NeverSink)"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": {
+    "rarity": [
+     "Normal"
+    ],
+    "corrupted": false,
+    "mirrored": false,
+    "itemLevel": ">= 82",
+    "baseTypeList": [
+     "endgame->normalcraft->economy/group1t1"
+    ]
+   },
+   "style": "craft-top"
+  },
+  {
+   "id": "craft-eco",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Crafting-Basen mit passendem Item-Level (NeverSink)",
+    "en": "Crafting bases with the right item level (NeverSink)"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": [
+    {
+     "rarity": [
+      "Normal"
+     ],
+     "corrupted": false,
+     "mirrored": false,
+     "itemLevel": ">= 82",
+     "baseTypeList": [
+      "endgame->normalcraft->economy/group1t2"
+     ]
+    },
+    {
+     "rarity": [
+      "Normal"
+     ],
+     "corrupted": false,
+     "mirrored": false,
+     "itemLevel": ">= 81",
+     "baseTypeList": [
+      "endgame->normalcraft->economy/group2t2"
+     ]
+    },
+    {
+     "rarity": [
+      "Normal"
+     ],
+     "corrupted": false,
+     "mirrored": false,
+     "itemLevel": ">= 79",
+     "baseTypeList": [
+      "endgame->normalcraft->economy/group3t2"
+     ]
+    }
+   ],
+   "style": "craft"
+  },
+  {
+   "id": "craft-magic-tier",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Blaue Items mit sehr guter Mod-Stufe (5)",
+    "en": "Magic items with very good mod tier (5)"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": {
+    "rarity": [
+     "Magic"
+    ],
+    "class": [
+     "Amulets",
+     "Belts",
+     "Body Armours",
+     "Boots",
+     "Bows",
+     "Bucklers",
+     "Crest Shields",
+     "Crossbows",
+     "Daggers",
+     "Foci",
+     "Gloves",
+     "Helmets",
+     "One Hand Maces",
+     "One Hand Swords",
+     "Quarterstaves",
+     "Quivers",
+     "Rings",
+     "Sceptres",
+     "Spears",
+     "Staves",
+     "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
+     "Two Hand Maces",
+     "Two Hand Swords",
+     "Wands"
+    ],
+    "unidentifiedItemTier": ">= 5"
+   },
+   "style": "craft"
+  },
+  {
+   "id": "craft-top-bases",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Top-Basen mit Item-Level 82+ und Top-Schmuckbasen",
+    "en": "Top bases with item level 82+ and top jewellery bases"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "maxStrictness": 3,
+   "match": [
+    {
+     "rarity": [
+      "Normal",
+      "Magic"
+     ],
+     "corrupted": false,
+     "mirrored": false,
+     "itemLevel": ">= 82",
+     "baseTypeList": [
+      "rr/t1_top",
+      "endgame->jewellery/jt1",
+      "endgame->jewellery/jt2"
+     ]
+    },
+    {
+     "rarity": [
+      "Normal",
+      "Magic"
+     ],
+     "corrupted": false,
+     "mirrored": false,
+     "baseTypeList": [
+      "endgame->jewellery/jt1"
+     ]
+    }
+   ],
+   "style": "craft"
+  },
+  {
    "id": "gear-endgame-hide",
    "kind": "static",
    "action": "hide",
@@ -1614,20 +2526,26 @@
      "Boots",
      "Bows",
      "Bucklers",
+     "Crest Shields",
      "Crossbows",
+     "Daggers",
      "Foci",
      "Gloves",
      "Helmets",
      "One Hand Maces",
+     "One Hand Swords",
      "Quarterstaves",
      "Quivers",
      "Rings",
      "Sceptres",
-     "Shields",
      "Spears",
      "Staves",
      "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
      "Two Hand Maces",
+     "Two Hand Swords",
      "Wands"
     ]
    }
@@ -1655,20 +2573,26 @@
      "Boots",
      "Bows",
      "Bucklers",
+     "Crest Shields",
      "Crossbows",
+     "Daggers",
      "Foci",
      "Gloves",
      "Helmets",
      "One Hand Maces",
+     "One Hand Swords",
      "Quarterstaves",
      "Quivers",
      "Rings",
      "Sceptres",
-     "Shields",
      "Spears",
      "Staves",
      "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
      "Two Hand Maces",
+     "Two Hand Swords",
      "Wands"
     ],
     "sockets": ">= 1"
@@ -1698,20 +2622,26 @@
      "Boots",
      "Bows",
      "Bucklers",
+     "Crest Shields",
      "Crossbows",
+     "Daggers",
      "Foci",
      "Gloves",
      "Helmets",
      "One Hand Maces",
+     "One Hand Swords",
      "Quarterstaves",
      "Quivers",
      "Rings",
      "Sceptres",
-     "Shields",
      "Spears",
      "Staves",
      "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
      "Two Hand Maces",
+     "Two Hand Swords",
      "Wands"
     ],
     "quality": ">= 1"
@@ -1741,20 +2671,26 @@
      "Boots",
      "Bows",
      "Bucklers",
+     "Crest Shields",
      "Crossbows",
+     "Daggers",
      "Foci",
      "Gloves",
      "Helmets",
      "One Hand Maces",
+     "One Hand Swords",
      "Quarterstaves",
      "Quivers",
      "Rings",
      "Sceptres",
-     "Shields",
      "Spears",
      "Staves",
      "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
      "Two Hand Maces",
+     "Two Hand Swords",
      "Wands"
     ]
    }
@@ -1783,20 +2719,26 @@
       "Boots",
       "Bows",
       "Bucklers",
+      "Crest Shields",
       "Crossbows",
+      "Daggers",
       "Foci",
       "Gloves",
       "Helmets",
       "One Hand Maces",
+      "One Hand Swords",
       "Quarterstaves",
       "Quivers",
       "Rings",
       "Sceptres",
-      "Shields",
       "Spears",
       "Staves",
       "Talismans",
+      "Targes",
+      "Tower Shields",
+      "Traps",
       "Two Hand Maces",
+      "Two Hand Swords",
       "Wands"
      ],
      "quality": ">= 1"
@@ -1812,20 +2754,26 @@
       "Boots",
       "Bows",
       "Bucklers",
+      "Crest Shields",
       "Crossbows",
+      "Daggers",
       "Foci",
       "Gloves",
       "Helmets",
       "One Hand Maces",
+      "One Hand Swords",
       "Quarterstaves",
       "Quivers",
       "Rings",
       "Sceptres",
-      "Shields",
       "Spears",
       "Staves",
       "Talismans",
+      "Targes",
+      "Tower Shields",
+      "Traps",
       "Two Hand Maces",
+      "Two Hand Swords",
       "Wands"
      ],
      "sockets": ">= 1"
@@ -1852,20 +2800,26 @@
      "Boots",
      "Bows",
      "Bucklers",
+     "Crest Shields",
      "Crossbows",
+     "Daggers",
      "Foci",
      "Gloves",
      "Helmets",
      "One Hand Maces",
+     "One Hand Swords",
      "Quarterstaves",
      "Quivers",
      "Rings",
      "Sceptres",
-     "Shields",
      "Spears",
      "Staves",
      "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
      "Two Hand Maces",
+     "Two Hand Swords",
      "Wands"
     ]
    },
@@ -1890,20 +2844,26 @@
      "Boots",
      "Bows",
      "Bucklers",
+     "Crest Shields",
      "Crossbows",
+     "Daggers",
      "Foci",
      "Gloves",
      "Helmets",
      "One Hand Maces",
+     "One Hand Swords",
      "Quarterstaves",
      "Quivers",
      "Rings",
      "Sceptres",
-     "Shields",
      "Spears",
      "Staves",
      "Talismans",
+     "Targes",
+     "Tower Shields",
+     "Traps",
      "Two Hand Maces",
+     "Two Hand Swords",
      "Wands"
     ]
    },

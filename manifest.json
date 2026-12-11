@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 32,
+  "revision": 40,
   "released": "2026-12-11",
   "game": {
     "patch": "1.0.0"
@@ -13,12 +13,12 @@
     "bases": {
       "type": "bases",
       "path": "bases.json",
-      "sha256": "0b33196b40423b7c6e8a6eb36c4e39d0c9c2adf91d23071fa92807033d355159"
+      "sha256": "02b290972d285bac3cd5da53db6b2540723ddb2393b7433db6c56a3a2b6cbc0e"
     },
     "filter": {
       "type": "filter",
       "path": "filter.json",
-      "sha256": "f3cd953fda459464f3ffc139ce16527f0a877b98fb6ab8059ded600c79629f59"
+      "sha256": "a6d47ca614c99d6208eb2dc8a8e26efa07ef42279fa0483d3b30250ded813d26"
     },
     "act1": {
       "type": "act",
@@ -93,7 +93,12 @@
       "type": "act",
       "path": "act6.json",
       "sha256": "18033d2577185b9069836ea181e878095f58cff9ed58790ca2a2cec89f79c0ee"
+    },
+    "neversink": {
+      "path": "neversink.json",
+      "sha256": "c124913892b611ac322c61571da86369709e728465401334fa253fb75d3bbf1d",
+      "minAppVersion": "0.4.10"
     }
   },
-  "minAppVersion": "0.4.8"
+  "minAppVersion": "0.4.10"
 }
