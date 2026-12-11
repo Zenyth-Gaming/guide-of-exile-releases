@@ -1,5 +1,5 @@
 {
- "_hinweis": "Regeln von oben nach unten; im Spiel gewinnt der erste passende Block. Preise in Exalted Orbs, skaliert mit phaseSettings.priceFactor und der Strenge in der App (0 = 0,25x … 4 = 4x). Preisregeln gelten nur für die genannten Klassen; Items anderer Klassen fallen sicher zu den späteren Regeln durch. Stile: label = Name in der App (de/en). sound = eingebauter Spielsound [1..16, Lautstärke 0..300]; customSound = [\"goe:<id>\", Lautstärke] für einen mitgelieferten Sound der App (app/sounds.mjs). In der App kann jeder Stil geändert werden (Farben, Größe, Sound, Lichtstrahl, Minimap-Icon); diese Änderungen liegen in der config des Spielers und überleben Inhalts-Updates.",
+ "_hinweis": "Regeln von oben nach unten; im Spiel gewinnt der erste passende Block. Preise in Exalted Orbs, skaliert mit phaseSettings.priceFactor und der Strenge in der App (0 = 0,25x … 4 = 4x). Preisregeln gelten nur für die genannten Klassen; Items anderer Klassen fallen sicher zu den späteren Regeln durch. Stile: label = Name in der App (de/en). sound = eingebauter Spielsound [1..16, Lautstärke 0..300]; customSound = [\"goe:<id>\", Lautstärke] für einen mitgelieferten Sound der App (app/sounds.mjs). In der App kann jeder Stil geändert werden (Farben, Größe, Sound, Lichtstrahl, Minimap-Icon); diese Änderungen liegen in der config des Spielers und überleben Inhalts-Updates. Seit App 0.4.5: match darf bei static-Regeln eine Liste sein (ein Block pro Eintrag); areaLevel (\"<= 64\", \">= 15\") schränkt eine Regel innerhalb der Phase weiter ein; baseTypeContains schreibt BaseType ohne == (Teilname, z. B. \"Lesser\"). Der Spieler kann in der App jede Regel pro Phase an- und ausschalten (config filter.rulePhases), die Preisschwelle pro Phase ändern (filter.priceFactors) und eigene Ausnahmen für einzelne Items anlegen (filter.custom); deshalb Regel-IDs stabil halten. Analyse der 1.0-Regeln: Claude Doc 'Lootfilter 1.0: Was in welcher Phase sichtbar ist'.",
  "phaseSettings": {
   "campaign-early": {
    "priceFactor": 0.2
@@ -526,6 +526,126 @@
     150,
     150
    ]
+  },
+  "waystone-up": {
+   "label": {
+    "de": "Waystone: höher als deine Map",
+    "en": "Waystone: higher than your map"
+   },
+   "size": 42,
+   "text": [
+    255,
+    255,
+    255
+   ],
+   "border": [
+    120,
+    200,
+    255
+   ],
+   "background": [
+    40,
+    60,
+    140
+   ],
+   "sound": [
+    4,
+    200
+   ],
+   "beam": "Blue",
+   "beamTemp": true,
+   "icon": [
+    1,
+    "Blue",
+    "Square"
+   ]
+  },
+  "new": {
+   "label": {
+    "de": "Neu / unbekannt",
+    "en": "New / unknown"
+   },
+   "size": 40,
+   "text": [
+    255,
+    0,
+    255
+   ],
+   "border": [
+    255,
+    0,
+    255
+   ],
+   "background": [
+    40,
+    0,
+    40
+   ],
+   "sound": [
+    7,
+    200
+   ],
+   "beam": "Pink",
+   "icon": [
+    1,
+    "Pink",
+    "Cross"
+   ]
+  },
+  "unique-low": {
+   "label": {
+    "de": "Unique (billig)",
+    "en": "Unique (cheap)"
+   },
+   "size": 32,
+   "text": [
+    175,
+    96,
+    37
+   ],
+   "border": [
+    110,
+    60,
+    25
+   ],
+   "icon": [
+    2,
+    "Brown",
+    "Star"
+   ]
+  },
+  "chance": {
+   "label": {
+    "de": "Chance-Basis",
+    "en": "Chance base"
+   },
+   "size": 40,
+   "text": [
+    255,
+    255,
+    255
+   ],
+   "border": [
+    175,
+    96,
+    37
+   ],
+   "background": [
+    90,
+    45,
+    15
+   ],
+   "sound": [
+    3,
+    200
+   ],
+   "beam": "Brown",
+   "beamTemp": true,
+   "icon": [
+    1,
+    "Brown",
+    "Kite"
+   ]
   }
  },
  "rules": [
@@ -566,8 +686,18 @@
     {
      "minEx": 15,
      "style": "unique-a"
+    },
+    {
+     "minEx": 1,
+     "style": "unique"
     }
-   ]
+   ],
+   "cheapStyle": "unique-low",
+   "hideBelow": [
+    "maps-mid",
+    "maps-late"
+   ],
+   "hideMinStrictness": 4
   },
   {
    "id": "unique",
@@ -583,6 +713,60 @@
     ]
    },
    "style": "unique"
+  },
+  {
+   "id": "chance-price",
+   "kind": "price",
+   "source": "uniqueBases",
+   "label": {
+    "de": "Chance-Basen nach Unique-Preis (weiß, nicht korrumpiert)",
+    "en": "Chance bases by unique price (normal, not corrupted)"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": {
+    "rarity": [
+     "Normal"
+    ],
+    "corrupted": false,
+    "mirrored": false
+   },
+   "tiers": [
+    {
+     "minEx": 40,
+     "style": "chance"
+    }
+   ]
+  },
+  {
+   "id": "chance-bases",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Bekannte Chance-Basen (Heavy/Utility Belt, Silver Charm)",
+    "en": "Known chance bases (Heavy/Utility Belt, Silver Charm)"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": {
+    "rarity": [
+     "Normal"
+    ],
+    "corrupted": false,
+    "mirrored": false,
+    "baseType": [
+     "Heavy Belt",
+     "Utility Belt",
+     "Silver Charm"
+    ]
+   },
+   "style": "chance"
   },
   {
    "id": "currency-price",
@@ -624,6 +808,102 @@
      "Pinnacle Keys",
      "Vault Keys",
      "Tablet"
+    ]
+   }
+  },
+  {
+   "id": "currency-leveling",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Leveling-Currency hervorheben (Kampagne)",
+    "en": "Highlight levelling currency (campaign)"
+   },
+   "phases": [
+    "campaign-early",
+    "campaign-late"
+   ],
+   "match": {
+    "class": [
+     "Stackable Currency"
+    ],
+    "baseType": [
+     "Artificer's Orb",
+     "Greater Orb of Augmentation",
+     "Greater Orb of Transmutation",
+     "Regal Orb",
+     "Lesser Jeweller's Orb",
+     "Gnawed Collarbone",
+     "Gnawed Jawbone",
+     "Gnawed Rib",
+     "Lesser Essence of Abrasion",
+     "Lesser Essence of Alacrity",
+     "Lesser Essence of Battle",
+     "Lesser Essence of Command",
+     "Lesser Essence of Electricity",
+     "Lesser Essence of Enhancement",
+     "Lesser Essence of Flames",
+     "Lesser Essence of Grounding",
+     "Lesser Essence of Haste",
+     "Lesser Essence of Ice",
+     "Lesser Essence of Insulation",
+     "Lesser Essence of Opulence",
+     "Lesser Essence of Ruin",
+     "Lesser Essence of Seeking",
+     "Lesser Essence of Sorcery",
+     "Lesser Essence of Thawing",
+     "Lesser Essence of the Body",
+     "Lesser Essence of the Infinite",
+     "Lesser Essence of the Mind"
+    ]
+   },
+   "style": "currency-b"
+  },
+  {
+   "id": "currency-supply-low-hide",
+   "kind": "static",
+   "action": "hide",
+   "label": {
+    "de": "Wisdom-Scrolls und Transmutation-Splitter in Maps ab Tier 6",
+    "en": "Wisdom scrolls and transmutation shards in tier 6+ maps"
+   },
+   "phases": [
+    "maps-mid",
+    "maps-late"
+   ],
+   "minStrictness": 2,
+   "match": {
+    "class": [
+     "Stackable Currency"
+    ],
+    "baseType": [
+     "Scroll of Wisdom",
+     "Transmutation Shard"
+    ]
+   }
+  },
+  {
+   "id": "currency-supply-hide",
+   "kind": "static",
+   "action": "hide",
+   "label": {
+    "de": "Transmutation, Augmentation und kleine Splitter ab Tier-11-Maps",
+    "en": "Transmutation, augmentation and small shards in tier 11+ maps"
+   },
+   "phases": [
+    "maps-late"
+   ],
+   "minStrictness": 3,
+   "match": {
+    "class": [
+     "Stackable Currency"
+    ],
+    "baseType": [
+     "Orb of Transmutation",
+     "Orb of Augmentation",
+     "Artificer's Shard",
+     "Alchemy Shard",
+     "Regal Shard"
     ]
    }
   },
@@ -717,13 +997,13 @@
    "kind": "static",
    "action": "hide",
    "label": {
-    "de": "Waystones unter Tier 10 ab Tier-11-Maps",
-    "en": "Waystones below tier 10 in tier 11+ maps"
+    "de": "Waystones unter Tier 10 ab Tier-11-Maps (nur sehr streng)",
+    "en": "Waystones below tier 10 in tier 11+ maps (very strict only)"
    },
    "phases": [
     "maps-late"
    ],
-   "minStrictness": 2,
+   "minStrictness": 4,
    "match": {
     "class": [
      "Waystones"
@@ -736,19 +1016,148 @@
    "kind": "static",
    "action": "hide",
    "label": {
-    "de": "Waystones unter Tier 5 in Tier-6–10-Maps (streng)",
-    "en": "Waystones below tier 5 in tier 6–10 maps (strict)"
+    "de": "Waystones unter Tier 5 in Tier-6–10-Maps (nur sehr streng)",
+    "en": "Waystones below tier 5 in tier 6–10 maps (very strict only)"
    },
    "phases": [
     "maps-mid"
    ],
-   "minStrictness": 3,
+   "minStrictness": 4,
    "match": {
     "class": [
      "Waystones"
     ],
     "waystoneTier": "< 5"
    }
+  },
+  {
+   "id": "waystone-upgrade",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Waystones mit höherem Tier als die aktuelle Map",
+    "en": "Waystones of a higher tier than the current map"
+   },
+   "phases": [
+    "maps-early",
+    "maps-mid",
+    "maps-late"
+   ],
+   "match": [
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 16",
+     "areaLevel": "<= 79"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 15",
+     "areaLevel": "<= 78"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 14",
+     "areaLevel": "<= 77"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 13",
+     "areaLevel": "<= 76"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 12",
+     "areaLevel": "<= 75"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 11",
+     "areaLevel": "<= 74"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 10",
+     "areaLevel": "<= 73"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 9",
+     "areaLevel": "<= 72"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 8",
+     "areaLevel": "<= 71"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 7",
+     "areaLevel": "<= 70"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 6",
+     "areaLevel": "<= 69"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 5",
+     "areaLevel": "<= 68"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 4",
+     "areaLevel": "<= 67"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 3",
+     "areaLevel": "<= 66"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 2",
+     "areaLevel": "<= 65"
+    },
+    {
+     "class": [
+      "Waystones"
+     ],
+     "waystoneTier": "== 1",
+     "areaLevel": "<= 64"
+    }
+   ],
+   "style": "waystone-up"
   },
   {
    "id": "waystone-high",
@@ -958,6 +1367,79 @@
     ]
    },
    "style": "rare-small"
+  },
+  {
+   "id": "flasks-outdated-hide",
+   "kind": "static",
+   "action": "hide",
+   "label": {
+    "de": "Veraltete Life-/Mana-Flasks beim Leveln (ohne Qualität)",
+    "en": "Outdated life/mana flasks while levelling (no quality)"
+   },
+   "phases": [
+    "campaign-early",
+    "campaign-late"
+   ],
+   "match": [
+    {
+     "class": [
+      "Life Flasks",
+      "Mana Flasks"
+     ],
+     "quality": "== 0",
+     "baseTypeContains": [
+      "Lesser",
+      "Medium"
+     ],
+     "areaLevel": ">= 15"
+    },
+    {
+     "class": [
+      "Life Flasks",
+      "Mana Flasks"
+     ],
+     "quality": "== 0",
+     "baseTypeContains": [
+      "Greater",
+      "Grand"
+     ],
+     "areaLevel": ">= 30"
+    },
+    {
+     "class": [
+      "Life Flasks",
+      "Mana Flasks"
+     ],
+     "quality": "== 0",
+     "baseTypeContains": [
+      "Giant",
+      "Colossal"
+     ],
+     "areaLevel": ">= 42"
+    },
+    {
+     "class": [
+      "Life Flasks",
+      "Mana Flasks"
+     ],
+     "quality": "== 0",
+     "baseTypeContains": [
+      "Gargantuan"
+     ],
+     "areaLevel": ">= 52"
+    },
+    {
+     "class": [
+      "Life Flasks",
+      "Mana Flasks"
+     ],
+     "quality": "== 0",
+     "baseTypeContains": [
+      "Transcendent"
+     ],
+     "areaLevel": ">= 62"
+    }
+   ]
   },
   {
    "id": "flasks-endgame-hide",
@@ -1175,6 +1657,80 @@
    }
   },
   {
+   "id": "salvage",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Blaue Ausrüstung mit Qualität oder Sockel (Salvage) in der Kampagne",
+    "en": "Magic gear with quality or sockets (salvage) in the campaign"
+   },
+   "phases": [
+    "campaign-early",
+    "campaign-late"
+   ],
+   "match": [
+    {
+     "rarity": [
+      "Magic"
+     ],
+     "class": [
+      "Amulets",
+      "Belts",
+      "Body Armours",
+      "Boots",
+      "Bows",
+      "Bucklers",
+      "Crossbows",
+      "Foci",
+      "Gloves",
+      "Helmets",
+      "One Hand Maces",
+      "Quarterstaves",
+      "Quivers",
+      "Rings",
+      "Sceptres",
+      "Shields",
+      "Spears",
+      "Staves",
+      "Talismans",
+      "Two Hand Maces",
+      "Wands"
+     ],
+     "quality": ">= 1"
+    },
+    {
+     "rarity": [
+      "Magic"
+     ],
+     "class": [
+      "Amulets",
+      "Belts",
+      "Body Armours",
+      "Boots",
+      "Bows",
+      "Bucklers",
+      "Crossbows",
+      "Foci",
+      "Gloves",
+      "Helmets",
+      "One Hand Maces",
+      "Quarterstaves",
+      "Quivers",
+      "Rings",
+      "Sceptres",
+      "Shields",
+      "Spears",
+      "Staves",
+      "Talismans",
+      "Two Hand Maces",
+      "Wands"
+     ],
+     "sockets": ">= 1"
+    }
+   ],
+   "style": "socketed"
+  },
+  {
    "id": "gear-magic",
    "kind": "static",
    "action": "show",
@@ -1249,6 +1805,16 @@
     ]
    },
    "style": "normal"
+  },
+  {
+   "id": "unknown",
+   "kind": "static",
+   "action": "show",
+   "label": {
+    "de": "Alles Unbekannte (z. B. neue 1.0-Items) auffällig zeigen",
+    "en": "Everything unknown (e.g. new 1.0 items), highlighted"
+   },
+   "style": "new"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "_hinweis": "levelRange ist das Gebietslevel (AreaLevel). Der Auto-Filter schaltet daran von selbst um, zusätzlich schreibt die App pro Phase eine feste Datei GuideOfExile-<Nr>-<id>.filter. Waystone-Tier + 64 = Gebietslevel (poe2wiki 'List of waystones': T1 = 65, T15 = 79, T16 = 80). Kampagnengrenzen für Patch 0.5.5: Kampagne bis Gebietslevel 64. Für 1.0 (11.12.2026, 6 Akte) neu prüfen.",
+  "_hinweis": "levelRange ist das Gebietslevel (AreaLevel). Der Auto-Filter schaltet daran von selbst um, zusätzlich schreibt die App pro Phase eine feste Datei GuideOfExile-<Nr>-<id>.filter. Waystone-Tier + 64 = Gebietslevel (poe2wiki 'List of waystones': T1 = 65, T15 = 79, T16 = 80). Patch 1.0 (11.12.2026): 6 Akte, keine Interludes mehr; die Kampagne endet weiterhin unter Gebietslevel 65 (erste Maps = T1 = 65). Grenze Akt 2/3 bei 30 bleibt; die Gebietslevel von Akt 5 und 6 sind noch nicht veröffentlicht (nach Launch mit Client.txt prüfen).",
   "phases": [
     {
       "id": "campaign-early",
@@ -8,8 +8,8 @@
         "en": "Campaign: Acts 1–2"
       },
       "description": {
-        "de": "Fast alles aufheben, was beim Leveln hilft: Waffen-Upgrades, Gems, jede Currency. Nichts wird ausgeblendet.",
-        "en": "Pick up almost everything that helps levelling: weapon upgrades, gems, all currency. Nothing is hidden."
+        "de": "Fast alles aufheben, was beim Leveln hilft: Waffen-Upgrades, Gems, jede Currency, Flasks der aktuellen Stufe. Nur veraltete Flasks ohne Qualität werden ausgeblendet.",
+        "en": "Pick up almost everything that helps levelling: weapon upgrades, gems, all currency, current flasks. Only outdated flasks without quality are hidden."
       },
       "levelRange": [
         1,
@@ -19,12 +19,12 @@
     {
       "id": "campaign-late",
       "name": {
-        "de": "Kampagne: Akt 3 bis Interludes",
-        "en": "Campaign: Act 3 to Interludes"
+        "de": "Kampagne: Akt 3–6",
+        "en": "Campaign: Acts 3–6"
       },
       "description": {
-        "de": "Resistenzen werden wichtig. Weiße Ausrüstung ohne Sockel und Qualität wird ausgeblendet.",
-        "en": "Resistances start to matter. White gear without sockets or quality is hidden."
+        "de": "Resistenzen werden wichtig. Weiße Ausrüstung ohne Sockel und Qualität und veraltete Flasks werden ausgeblendet, Leveling-Currency bleibt hervorgehoben.",
+        "en": "Resistances start to matter. White gear without sockets or quality and outdated flasks are hidden, levelling currency stays highlighted."
       },
       "levelRange": [
         31,
@@ -53,8 +53,8 @@
         "en": "Maps: tier 6–10"
       },
       "description": {
-        "de": "Höhere Preisschwellen. Billigste Currency wird nach Marktpreis ausgeblendet, ab Strenge 3 auch Waystones unter Tier 5.",
-        "en": "Higher price thresholds. The cheapest currency is hidden by market price, from strictness 3 also waystones below tier 5."
+        "de": "Höhere Preisschwellen. Billigste Currency wird nach Marktpreis ausgeblendet, dazu Wisdom-Scrolls und Transmutation-Splitter. Alle Waystones bleiben sichtbar (Commander verbrauchen sie).",
+        "en": "Higher price thresholds. The cheapest currency is hidden by market price, plus wisdom scrolls and transmutation shards. All waystones stay visible (commanders use them)."
       },
       "levelRange": [
         70,
@@ -68,8 +68,8 @@
         "en": "Maps: tier 11+"
       },
       "description": {
-        "de": "Nur noch, was sich lohnt. Billige Currency und Waystones unter Tier 10 verschwinden, je nach Strenge auch kleines Gold und Rare-Ausrüstung.",
-        "en": "Only what is worth it. Cheap currency and waystones below tier 10 disappear, depending on strictness also small gold and rare gear."
+        "de": "Nur noch, was sich lohnt. Billige Currency verschwindet, ab Strenge 3 auch Transmutation/Augmentation und kleines Gold. Waystones über deinem Tier werden extra hervorgehoben.",
+        "en": "Only what is worth it. Cheap currency disappears, from strictness 3 also transmutation/augmentation and small gold. Waystones above your tier get an extra highlight."
       },
       "levelRange": [
         75,
