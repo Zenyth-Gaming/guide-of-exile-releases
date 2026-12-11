@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "source": "poe.ninja",
+ "generatedAt": 1796990611499,
+ "leagues": [
+  {
+   "id": "Standard",
+   "name": "Standard",
+   "file": "standard.json",
+   "uniques": 0,
+   "exchange": 564,
+   "errors": 0
+  },
+  {
+   "id": "Hardcore",
+   "name": "Hardcore",
+   "file": "hardcore.json",
+   "uniques": 0,
+   "exchange": 30,
+   "errors": 0
+  }
+ ]
+}
