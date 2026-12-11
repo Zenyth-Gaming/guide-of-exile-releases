@@ -1,0 +1,33 @@
+# Hourly poe.ninja price cache for the app (see scripts/ninja-cache.mjs).
+# Publishes the files on the branch `prices` as a single commit (history is
+# replaced each run, so the repository does not grow).
+name: Preis-Cache (poe.ninja)
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ninja-cache
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Preise holen
+        run: node scripts/ninja-cache.mjs out
+      - name: Auf Branch prices veröffentlichen
+        run: |
+          cd out
+          git init -q -b prices
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Preise $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" prices
