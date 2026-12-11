@@ -34,9 +34,12 @@ async function get(path) {
   }
 }
 
-// Same normalisation as parseNinja in the app (app/prices.mjs).
-export function parse(json, kind) {
-  const exPerDiv = json?.core?.rates?.exalted;
+// Same normalisation as parseNinja in the app (app/prices.mjs). Unique
+// overviews may come without `core`; then the rates of the Currency exchange
+// overview of the same league are used (both are quoted in the league's
+// primary currency).
+export function parse(json, kind, fallbackCore = null) {
+  const exPerDiv = (json?.core ?? fallbackCore)?.rates?.exalted;
   if (!Number.isFinite(exPerDiv) || !Array.isArray(json?.lines)) return [];
   const r = x => Math.round(x * 1000) / 1000;
   if (kind === 'unique') {
@@ -51,12 +54,17 @@ export function parse(json, kind) {
 async function league(id) {
   const q = t => `league=${encodeURIComponent(id)}&type=${t}`;
   const uniques = [], exchange = [], errors = [];
-  for (const t of UNIQUE_TYPES) {
-    try { uniques.push(...parse(await get(`stash/current/item/overview?${q(t)}`), 'unique')); } catch (e) { errors.push(e.message); }
+  let core = null;
+  for (const t of EXCHANGE_TYPES) {
+    try {
+      const json = await get(`exchange/current/overview?${q(t)}`);
+      if (t === 'Currency') core = json?.core ?? null;
+      exchange.push(...parse(json, 'exchange'));
+    } catch (e) { errors.push(e.message); }
     await sleep(PAUSE_MS);
   }
-  for (const t of EXCHANGE_TYPES) {
-    try { exchange.push(...parse(await get(`exchange/current/overview?${q(t)}`), 'exchange')); } catch (e) { errors.push(e.message); }
+  for (const t of UNIQUE_TYPES) {
+    try { uniques.push(...parse(await get(`stash/current/item/overview?${q(t)}`), 'unique', core)); } catch (e) { errors.push(e.message); }
     await sleep(PAUSE_MS);
   }
   return { uniques, exchange, errors };
