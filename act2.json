@@ -112,6 +112,11 @@
       "title": "Maxroll: 0.5.5 Forbidden Rites Patch Notes",
       "url": "https://maxroll.gg/poe2/news/0-5-5-forbidden-rites-patch-notes",
       "checked": "2026-10-26"
+    },
+    {
+      "title": "GGG: Content Update 1.0.0 — Path of Exile 2: Full Release (Patch Notes)",
+      "url": "https://pathofexile2.com/community/post/683",
+      "checked": "2026-12-08"
     }
   ],
   "zones": [
@@ -134,20 +139,6 @@
           "beginner": {
             "de": "Akt 2 beginnt nicht in einer sicheren Stadt, sondern mitten in einem Überfall. Der vordere Bereich mit den NPCs ist sicher, dahinter liegt ein normales Kampfgebiet. Erst wenn du den Anführer besiegt hast, öffnet sich die eigentliche Stadt, die Ardura Caravan.",
             "en": "Act 2 doesn't start in a safe town but in the middle of a raid. The front area with the NPCs is safe; behind it is a normal combat area. Only once you've killed the leader does the actual town, the Ardura Caravan, open up."
-          }
-        },
-        {
-          "id": "forbidden-rites-ritual",
-          "text": {
-            "de": "Nur in der Forbidden-Rites-Liga (0.5.5): Jedes Kampagnengebiet hat einen Ritual-Altar. Zweimal pro Akt liegen die Ritual-Bildnisse direkt auf dem Bosskampf eines Gebiets – besiegte Bosse kehren im nächsten Ritual der Kette als Welle zurück.",
-            "en": "Forbidden Rites league (0.5.5) only: every campaign area has a Ritual altar. Twice per act, the Ritual effigies sit right on an area's boss fight – defeated bosses return as a wave in the next Ritual of the chain."
-          },
-          "kind": "tip",
-          "optional": true,
-          "mechanic": "liga-mechanik",
-          "beginner": {
-            "de": "Rituale in der Kampagne geben vor allem Leveling-Beute: Währung und Ausrüstung. Wer die ganze Boss-Kette eines Akts schafft, kann seinen Tribut am Ende für Unique-Gegenstände ausgeben. In Akt 2 gehören dazu die Quests Desert Omens und Ash and Bone. Im Standard- und im Runes-of-Aldur-Modus gibt es das nicht.",
-            "en": "Campaign Rituals mainly give leveling loot: currency and gear. If you complete an act's entire boss chain, you can spend your Tribute on unique items at the end. In Act 2 this includes the quests Desert Omens and Ash and Bone. This doesn't exist in Standard or in Runes of Aldur mode."
           }
         },
         {
@@ -1470,6 +1461,27 @@
           "kind": "boss"
         },
         {
+          "id": "rattlecage-spirit-gem",
+          "kind": "loot",
+          "text": {
+            "de": "Neu in 1.0: Beim ersten Sieg lässt Rattlecage einen Uncut Spirit Gem fallen. Aufheben!",
+            "en": "New in 1.0: the first time you defeat Rattlecage, he drops an Uncut Spirit Gem. Pick it up!"
+          },
+          "reward": {
+            "type": "gem",
+            "label": {
+              "de": "Uncut Spirit Gem (erster Sieg)",
+              "en": "Uncut Spirit Gem (first kill)"
+            },
+            "permanent": false
+          },
+          "mechanic": "spirit-gems",
+          "beginner": {
+            "de": "Mit einem Spirit Gem schaltest du einen dauerhaften Buff frei, der Spirit statt Mana kostet.",
+            "en": "A Spirit Gem unlocks a persistent buff that costs Spirit instead of Mana."
+          }
+        },
+        {
           "id": "ascendancy-reward",
           "text": {
             "de": "Aktiviere im Belohnungsraum den Ascension-Schrein, wähle deine Aufstiegsklasse und verteile die ersten 2 Aufstiegspunkte. Öffne danach die Truhen mit gefundenen Schlüsseln.",
@@ -1494,8 +1506,8 @@
         {
           "id": "trial-reforge-bench",
           "text": {
-            "de": "Nutze die Reforging Bench am Eingang der Prüfung, um unbrauchbare Gegenstände gleichen Typs umzuschmieden.",
-            "en": "Use the Reforging Bench at the trial entrance to reforge unwanted items of the same type."
+            "de": "Nutze die Forgemaster's Bench am Eingang der Prüfung, um unbrauchbare Gegenstände gleichen Typs umzuschmieden.",
+            "en": "Use the Forgemaster's Bench at the trial entrance to reforge unwanted items of the same type."
           },
           "kind": "tip",
           "optional": true,

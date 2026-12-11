@@ -14,8 +14,8 @@
     53
   ],
   "summary": {
-    "de": "Von der Hafenstadt Kingsmarch segelst du mit Kapitänin Makoru über das Karui-Archipel, um die drei Teile der Precursor-Waffe zu finden. Die Inseln sind weitgehend frei wählbar, ihr Gebietslevel steigt mit jeder abgeschlossenen Insel. Unterwegs gibt es viele dauerhafte Boni (Kaom's/Rakiata's Lesson, +5 % Mana, drei Tattoos, Fläschchen-Bonus, 4 Waffenset-Passivpunkte). Der Akt endet mit Tavakai, the Chieftain im Heart of the Tribe und schaltet die Interludes frei.",
-    "en": "From the port town of Kingsmarch you sail with Captain Makoru across the Karui archipelago to find the three parts of the Precursor weapon. You can mostly pick the islands in any order; their area level rises with every island you complete. Along the way there are many permanent bonuses (Kaom's/Rakiata's Lesson, +5% Mana, three Tattoos, a Flask bonus, 4 Weapon Set Passive Skill Points). The act ends with Tavakai, the Chieftain in the Heart of the Tribe and unlocks the Interludes."
+    "de": "Von der Hafenstadt Kingsmarch segelst du mit Kapitänin Makoru über das Karui-Archipel, um die drei Teile der Precursor-Waffe zu finden. Die Inseln sind weitgehend frei wählbar, ihr Gebietslevel steigt mit jeder abgeschlossenen Insel. Unterwegs gibt es viele dauerhafte Boni (Kaom's/Rakiata's Lesson, +5 % Mana, drei Tattoos, Fläschchen-Bonus, 4 Waffenset-Passivpunkte). Der Akt endet mit Tavakai, the Chieftain im Heart of the Tribe und führt dich danach weiter nach Oriath (Akt 5). Die Interludes gibt es seit 1.0 nicht mehr.",
+    "en": "From the port town of Kingsmarch you sail with Captain Makoru across the Karui archipelago to find the three parts of the Precursor weapon. You can mostly pick the islands in any order; their area level rises with every island you complete. Along the way there are many permanent bonuses (Kaom's/Rakiata's Lesson, +5% Mana, three Tattoos, a Flask bonus, 4 Weapon Set Passive Skill Points). The act ends with Tavakai, the Chieftain in the Heart of the Tribe and then leads you on to Oriath (Act 5). The Interludes no longer exist since 1.0."
   },
   "recommended": {
     "level": 53,
@@ -40,8 +40,8 @@
       "en": "Eye of Hinekora: the Silent Hall grants +5% maximum Mana and a Greater Mind Rune. Matiki must be freed first (0.5: held by Diamora, can change per league)."
     },
     {
-      "de": "Akt 4 hat −30 % Resistenzstrafe, die Interludes bis −50 %. Vor dem Wechsel Elementar-Res möglichst Richtung 75 % bringen (Pearlescent Amulet, Magma-Ring, Tattoos).",
-      "en": "Act 4 has a −30% resistance penalty, the Interludes up to −50%. Before moving on, get your Elemental Resistances as close to 75% as possible (Pearlescent Amulet, Magma ring, Tattoos)."
+      "de": "Akt 4 hat −30 % Resistenzstrafe, im Endgame sind es −60 %. Die Strafe in Akt 5 und 6 ist noch nicht bekannt. Bring deine Elementar-Res vor Akt 5 möglichst Richtung 75 % (Pearlescent Amulet, Magma-Ring, Tattoos).",
+      "en": "Act 4 has a −30% resistance penalty; in the endgame it is −60%. The penalty in Acts 5 and 6 isn't known yet. Before Act 5, push your elemental res as close to 75% as you can (Pearlescent Amulet, Magma Ring, Tattoos)."
     },
     {
       "de": "Arastas: Morning Bell (3 Regal Orbs) und Evening Bell (3 Exalted Orbs) mitnehmen – schnellste Währung des Akts.",
@@ -142,6 +142,16 @@
       "title": "GGG: 0.5.5c Patch Notes",
       "url": "https://www.pathofexile.com/forum/view-thread/4006357",
       "checked": "2026-10-26"
+    },
+    {
+      "title": "GGG: Path of Exile 2 1.0 Full Release FAQ",
+      "url": "https://pathofexile2.com/community/post/93",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "GGG: Content Update 1.0.0 — Path of Exile 2: Full Release (Patch Notes)",
+      "url": "https://pathofexile2.com/community/post/683",
+      "checked": "2026-12-08"
     }
   ],
   "zones": [
@@ -241,7 +251,7 @@
         },
         {
           "de": "Salvage- und Reforge-Bench stehen auch hier, sofern du sie in Akt 1 bzw. Akt 3 freigeschaltet hast. Prüfe direkt Rog und Dannig auf Resistenz-Schmuck und bessere Waffen.",
-          "en": "The Salvage Bench and Reforging Bench are here too, provided you unlocked them in Act 1 and Act 3 respectively. Check Rog and Dannig right away for resistance jewellery and better weapons."
+          "en": "The Salvage Bench and Forgemaster's Bench are here too, provided you unlocked them in Act 1 and Act 3 respectively. Check Rog and Dannig right away for resistance jewellery and better weapons."
         },
         {
           "de": "Kein Aufstiegs-Trial in Akt 4. Hast du die zweite Aufstiegsprüfung (Punkte 3–4) aus Akt 2/3 noch offen, lohnt sie sich jetzt. Punkte 5–8 gibt es erst im Endgame über die höherstufigen Trial-of-the-Sekhemas-/Trial-of-Chaos-Versionen.",
@@ -997,8 +1007,8 @@
             "permanent": true
           },
           "beginner": {
-            "de": "Jedes der drei Tattoos ist eine dauerhafte Wahl. Für die meisten Builds sind die Resistenzen besser, weil die Strafe ab den Interludes weiter steigt. Nimm das Attribut nur, wenn dir genau dieser Wert für Ausrüstung oder Gems fehlt.",
-            "en": "Each of the three Tattoos is a permanent choice. For most builds the resistances are better, because the penalty keeps rising from the Interludes onward. Only take the attribute if you're missing exactly that stat for gear or gems."
+            "de": "Jedes der drei Tattoos ist eine dauerhafte Wahl. Für die meisten Builds sind die Resistenzen besser, weil die Strafe in den nächsten Akten weiter steigt. Nimm das Attribut nur, wenn dir genau dieser Wert für Ausrüstung oder Gems fehlt.",
+            "en": "Each of the three Tattoos is a permanent choice. For most builds the resistances are better, because the penalty keeps rising in the next acts. Only take the attribute if you're missing exactly that stat for gear or gems."
           }
         },
         {
@@ -1624,13 +1634,13 @@
         {
           "id": "finish-the-search",
           "text": {
-            "de": "Kehre nach Kingsmarch zurück und sprich mit The Hooded One. The Search ist abgeschlossen, die Interludes sind freigeschaltet.",
-            "en": "Return to Kingsmarch and talk to The Hooded One. The Search is complete and the Interludes are unlocked."
+            "de": "Kehre nach Kingsmarch zurück und sprich mit The Hooded One. The Search ist abgeschlossen, weiter geht es mit Akt 5.",
+            "en": "Return to Kingsmarch and talk to The Hooded One. The Search is complete; next up is Act 5."
           },
           "kind": "main",
           "beginner": {
-            "de": "Als Nächstes sammelst du in drei Interludes Verbündete gegen Oriath (Reihenfolge im Spiel: The Stolen Barya, Doryani's Contingency, The Curse of Holten). Die Resistenzstrafe richtet sich dort nach dem Gebietslevel und steigt auf −40 % bis −50 %.",
-            "en": "Next, you gather allies against Oriath across three Interludes (in-game order: The Stolen Barya, Doryani's Contingency, The Curse of Holten). The resistance penalty there depends on the area level and rises to −40% to −50%."
+            "de": "Seit Version 1.0 gibt es die drei Interludes nicht mehr. Nach Akt 4 geht die Kampagne direkt mit Akt 5 in Oriath weiter. Charaktere, die vor 1.0 mitten in einem Interlude waren, landen laut GGG in Kingsmarch am Ende von Akt 4.",
+            "en": "Since version 1.0 the three Interludes no longer exist. After Act 4 the campaign continues straight into Act 5 in Oriath. According to GGG, characters that were in the middle of an Interlude before 1.0 end up in Kingsmarch at the end of Act 4."
           }
         },
         {

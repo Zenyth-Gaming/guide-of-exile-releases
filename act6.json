@@ -1,0 +1,64 @@
+{
+  "id": "act6",
+  "order": 6,
+  "name": {
+    "de": "Akt 6",
+    "en": "Act 6"
+  },
+  "title": {
+    "de": "Finale der Kampagne (Coming soon)",
+    "en": "Campaign finale (coming soon)"
+  },
+  "levelRange": [
+    60,
+    70
+  ],
+  "summary": {
+    "de": "Neu in Version 1.0: Akt 6 schließt die Kampagne ab. Schauplatz, Route und Bosse hat GGG noch nicht im Detail veröffentlicht. Der Stufenbereich ist vorläufig geschätzt.",
+    "en": "New in version 1.0: Act 6 concludes the campaign. GGG has not published the setting, route and bosses in detail yet. The level range is a provisional estimate."
+  },
+  "checklist": [
+    {
+      "de": "Coming soon: Checkliste mit Belohnungen, Passivpunkten und Bossen folgt nach den Patchnotes.",
+      "en": "Coming soon: a checklist with rewards, passive points and bosses follows after the patch notes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GGG: Path of Exile 2 Reveals New Shadow Class, Complete Campaign, and Conquerors of Wraeclast League",
+      "url": "https://www.pathofexile.com/forum/view-thread/4013917",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "GGG: Path of Exile 2 1.0 Full Release FAQ",
+      "url": "https://pathofexile2.com/community/post/93",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "GGG: Content Update 1.0.0 — Path of Exile 2: Full Release (Patch Notes)",
+      "url": "https://pathofexile2.com/community/post/683",
+      "checked": "2026-12-08"
+    }
+  ],
+  "zones": [
+    {
+      "id": "act6-start",
+      "name": "Act 6",
+      "areaId": null,
+      "town": false,
+      "waypoint": false,
+      "steps": [
+        {
+          "id": "act6-coming-soon",
+          "kind": "tip",
+          "text": {
+            "de": "Coming soon: Die genaue Route, Belohnungen und Bosse trage ich ein, sobald die 1.0-Patchnotes und der Release (11.12.2026) da sind.",
+            "en": "Coming soon: the exact route, rewards and bosses will be added once the 1.0 patch notes and the release (11 Dec 2026) are out."
+          }
+        }
+      ],
+      "tips": []
+    }
+  ],
+  "bosses": []
+}

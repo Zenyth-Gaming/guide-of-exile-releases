@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 16,
-  "released": "2026-12-04",
+  "revision": 19,
+  "released": "2026-12-08",
   "game": {
-    "patch": "0.5.5"
+    "patch": "1.0.0"
   },
   "files": {
     "phases": {
@@ -23,46 +23,31 @@
     "act1": {
       "type": "act",
       "path": "act1.json",
-      "sha256": "12c1b80cd3c76de2abc5ae029278768b00cb2c6fef02f57d5921ad112783a325"
+      "sha256": "cfa302834058db196e0d3e59f3aee000dd718b1caa152fb806d232c258be6ea5"
     },
     "endgame": {
       "type": "act",
       "path": "endgame.json",
-      "sha256": "c5a1a476293ed24ce4587ae01fbd138b7d120ea8fbd999f231e43e4346280a99"
+      "sha256": "e9a4f0cadc9b7f45b8e8aaff626f71cf247a47c27df804fb36b8f777c3e05a8c"
     },
     "act2": {
       "type": "act",
       "path": "act2.json",
-      "sha256": "bcf0685b7329f59a098c56a648b4b017014aab2a26717b185bdaf9816ea36aaf"
+      "sha256": "812fb096ebcebba97032ead6ce8d54653e96e58625e39f80644986120d498754"
     },
     "act3": {
       "type": "act",
       "path": "act3.json",
-      "sha256": "66c860f31c3424ce3f4cf06da08e131256fc58e4f6003cff9a65d343f6589ae9"
-    },
-    "interlude1": {
-      "type": "act",
-      "path": "interlude1.json",
-      "sha256": "6edab4de7ad36049edf3bd60c20a7e4619ac753361f1bde0d2c8c7048c76a24a"
-    },
-    "interlude2": {
-      "type": "act",
-      "path": "interlude2.json",
-      "sha256": "ddec1c27ff69099721328c74f17b21931636352ae308ea05dbd92c26233a39f5"
-    },
-    "interlude3": {
-      "type": "act",
-      "path": "interlude3.json",
-      "sha256": "f72c53029d333eb8777c67bd858c64435c834788beb1a5fdc370d4448e706678"
+      "sha256": "7b9804a60290ecbc69fcac02c68c8e1e8bf75e9f3574cd0fdcc7ce994072d604"
     },
     "act4": {
       "type": "act",
       "path": "act4.json",
-      "sha256": "7971508df17874846564862250d180768dd7d8134e6435cedd376188cc12fd05"
+      "sha256": "cf0cd0747dc5dfd3b468227b3f748d58b922b7fd8d5d07b32480837c913ca01d"
     },
     "mechanics": {
       "path": "mechanics.json",
-      "sha256": "dccf5a40c5ab66d5d4acbe949a37644c81828891abeba0f5f8ad2ed36c7cf488"
+      "sha256": "94f4b95259778aca3725218ea03f6abc48ec0f3de4ced4f0cfdea15d03c83ea6"
     },
     "layouts-act3": {
       "type": "layouts",
@@ -98,6 +83,16 @@
       "type": "layouts",
       "path": "layouts-interlude3.json",
       "sha256": "c804ba075a99791c83811532197c7597827a4a61d269c84e6d8d4c19b8d24eb8"
+    },
+    "act5": {
+      "type": "act",
+      "path": "act5.json",
+      "sha256": "5e1cff784582bc6fc50056a869e87cde4297751618092cd20b2ec70d9edadba4"
+    },
+    "act6": {
+      "type": "act",
+      "path": "act6.json",
+      "sha256": "18033d2577185b9069836ea181e878095f58cff9ed58790ca2a2cec89f79c0ee"
     }
   },
   "minAppVersion": "0.4.0"

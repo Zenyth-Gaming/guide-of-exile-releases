@@ -102,6 +102,11 @@
       "title": "Playnews: Forbidden Rites Kampagnen-Rituale",
       "url": "https://www.playnews.gg/en/guides/path-of-exile-2-forbidden-rites-campaign-rituals-2-clusters-of-effigies-per-act-1-per-interlude-and-tribute-to-spend",
       "checked": "2026-10-26"
+    },
+    {
+      "title": "GGG: Content Update 1.0.0 — Path of Exile 2: Full Release (Patch Notes)",
+      "url": "https://pathofexile2.com/community/post/683",
+      "checked": "2026-12-08"
     }
   ],
   "zones": [
@@ -219,10 +224,6 @@
         {
           "de": "Alle Truhen am Weg mitnehmen: Hier fallen die ersten Ausrüstungsteile für die ersten Level.",
           "en": "Open every chest along the way: this is where your first gear for the early levels drops."
-        },
-        {
-          "de": "In der Forbidden-Rites-Liga (0.5.5) hat jede Kampagnenzone ein Ritual. Früh lohnt es sich nur, wenn es am Weg liegt.",
-          "en": "In the Forbidden Rites league (0.5.5), every campaign zone has a Ritual. Early on it's only worth doing if it's on your path."
         }
       ]
     },
@@ -464,20 +465,6 @@
               "en": "Uncut Skill Gem (Level 1)"
             },
             "permanent": false
-          }
-        },
-        {
-          "id": "clearfell-ritual",
-          "text": {
-            "de": "Nur Forbidden-Rites-Liga: Ein Ritual-Altar in der Zone kann Currency und Ausrüstung bringen. Monster im Kreis töten, Altar aktivieren, die wiederbelebten Monster erneut besiegen.",
-            "en": "Forbidden Rites league only: a Ritual altar in the zone can give currency and gear. Kill the monsters in the circle, activate the altar, then defeat the revived monsters again."
-          },
-          "kind": "tip",
-          "optional": true,
-          "mechanic": "liga-mechanik",
-          "beginner": {
-            "de": "Für das Ritual bekommst du Tribute, eine Währung, die du am Altar gegen Belohnungen (Favours) tauschst. In der Kampagne sind das vor allem Leveling-Items wie Crafting-Currency und Ausrüstung. Zweimal pro Akt liegen zusätzlich Effigy-Cluster auf einem Bosskampf. Wer schnell sein will, nimmt nur Rituale am Weg mit.",
-            "en": "Rituals give you Tribute, a currency you spend at the altar on rewards (Favours). In the campaign these are mostly leveling items such as crafting currency and gear. Twice per act, Effigy clusters also sit on a boss fight. If you want to be fast, only do Rituals that are on your path."
           }
         },
         {
@@ -858,6 +845,12 @@
             "en": "Talk to Una to complete \"Secrets in the Dark\". Then continue to The Grim Tangle (via the Grelwood or by Waypoint if already activated)."
           },
           "kind": "main"
+        }
+      ],
+      "tips": [
+        {
+          "de": "Seit 1.0 kannst du Una nach der Befreiung des Hooded One am Tree of Souls direkt in The Grim Tangle holen, ohne vorher zurück ins Lager zu müssen.",
+          "en": "Since 1.0, after freeing the Hooded One at the Tree of Souls, you can summon Una directly to The Grim Tangle without returning to the encampment first."
         }
       ]
     },
@@ -1527,8 +1520,8 @@
       ],
       "tips": [
         {
-          "de": "Für Forbidden-Rites-Charaktere (0.5.5) irrelevant. Einfach überspringen.",
-          "en": "Irrelevant for Forbidden Rites characters (0.5.5). Just skip it."
+          "de": "Die Liga Runes of Aldur endete am 07.12.2026. Ob diese Kette in 1.0 noch im Spiel ist, prüfen wir nach dem Release.",
+          "en": "The Runes of Aldur league ended on 7 Dec 2026. Whether this chain still exists in 1.0 will be checked after the release."
         }
       ]
     },
@@ -1723,6 +1716,12 @@
             "de": "Runen steckst du in Sockel von Waffen und Rüstungen, sie geben feste Boni. Desert = Feuerresistenz bzw. Feuerschaden, Glacial = Kälte, Storm = Blitz, Iron = Verteidigung bzw. physischer Schaden. Einen Sockel fügst du mit einem Artificer's Orb hinzu.",
             "en": "Runes go into sockets on weapons and armour and give fixed bonuses. Desert = Fire Resistance or Fire damage, Glacial = Cold, Storm = Lightning, Iron = defences or Physical damage. You add a socket with an Artificer's Orb."
           }
+        }
+      ],
+      "tips": [
+        {
+          "de": "Seit 1.0 startet Renly die Quest „Finding the Forge“ schon, sobald The Hooded One in Clearfell geheilt ist. Vorher ging das erst nach dem Tree of Souls.",
+          "en": "Since 1.0, Renly starts the quest \"Finding the Forge\" as soon as The Hooded One has been healed in Clearfell. Previously this only happened after the Tree of Souls."
         }
       ]
     },

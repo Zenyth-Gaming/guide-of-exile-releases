@@ -174,6 +174,21 @@
       "title": "Offizielle Patchnotes 0.5.5",
       "url": "https://www.pathofexile.com/forum/view-thread/4000864",
       "checked": "2026-10-26"
+    },
+    {
+      "title": "GGG: Path of Exile 2 Reveals New Shadow Class, Complete Campaign, and Conquerors of Wraeclast League",
+      "url": "https://www.pathofexile.com/forum/view-thread/4013917",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "GGG: Path of Exile 2 1.0 Full Release FAQ",
+      "url": "https://pathofexile2.com/community/post/93",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "GGG: Content Update 1.0.0 — Path of Exile 2: Full Release (Patch Notes)",
+      "url": "https://pathofexile2.com/community/post/683",
+      "checked": "2026-12-08"
     }
   ],
   "mechanics": [
@@ -359,8 +374,8 @@
           "en": "Checkpoints are placed all over every area. Walk past one and it activates and, according to the wiki, fully refills your flasks and charms. When you die, you can choose: respawn at the last activated checkpoint or waypoint, or in the last town. You can also use the map to jump between activated checkpoints within an area, which saves long walks back."
         },
         {
-          "de": "In der Kampagne (Akte und Interludes) gibt es laut Wiki keine Strafe für den Tod: Du verlierst keine Erfahrung. Allerdings wird das Gebiet zurückgesetzt: Die meisten Monster erscheinen neu, und Gegenstände, die noch am Boden liegen, verschwinden. Ausnahme sind bestimmte garantierte Boss-Drops, meist ungeschliffene Gems. Hebe wichtige Beute also auf, bevor du einen riskanten Kampf beginnst.",
-          "en": "In the campaign (acts and interludes) there's no death penalty according to the wiki: you don't lose any experience. However, the area resets: most monsters respawn, and items still lying on the ground disappear. The exception is certain guaranteed boss drops, usually Uncut Skill Gems. So pick up important loot before you start a risky fight."
+          "de": "In der Kampagne gibt es laut Wiki keine Strafe für den Tod: Du verlierst keine Erfahrung. Allerdings wird das Gebiet zurückgesetzt: Die meisten Monster erscheinen neu, und Gegenstände, die noch am Boden liegen, verschwinden. Ausnahme sind bestimmte garantierte Boss-Drops, meist ungeschliffene Gems. Hebe wichtige Beute also auf, bevor du einen riskanten Kampf beginnst.",
+          "en": "In the campaign there's no death penalty according to the wiki: you don't lose any experience. However, the area resets: most monsters respawn, and items still lying on the ground disappear. The exception is certain guaranteed boss drops, usually Uncut Skill Gems. So pick up important loot before you start a risky fight."
         },
         {
           "de": "Im Endgame (Karten/Maps) ist es anders: Jeder Tod kostet 10 % der Erfahrung, die für die nächste Stufe nötig ist; eine Stufe verlieren kannst du aber nicht. Außerdem verbrauchst du beim Wiedereinstieg in eine Map ein Portal, und die Zahl der Portale ist begrenzt. Bei Pinnacle-Bossen gibt es keinen Erfahrungsverlust.",
@@ -489,8 +504,8 @@
           "en": "Take a quick look at the vendors on every town visit. They get new stock as you level."
         },
         {
-          "de": "Werkbänke in der Stadt (Salvage Bench, später Reforging Bench) sind kostenlos nutzbar und machen Müll zu nützlichen Materialien.",
-          "en": "The benches in town (Salvage Bench, later the Reforging Bench) are free to use and turn junk into useful materials."
+          "de": "Werkbänke in der Stadt (Salvage Bench, später Forgemaster's Bench) sind kostenlos nutzbar und machen Müll zu nützlichen Materialien.",
+          "en": "The benches in town (Salvage Bench, later the Forgemaster's Bench) are free to use and turn junk into useful materials."
         }
       ],
       "related": [
@@ -932,8 +947,8 @@
         "zone": "clearfell"
       },
       "summary": {
-        "de": "Der Passivbaum ist ein großes Netz aus Knoten mit dauerhaften Boni. Pro Stufenaufstieg bekommst du einen Punkt, dazu kommen 24 Punkte aus Quests: insgesamt bis zu 123.",
-        "en": "The passive tree is a huge web of nodes with permanent bonuses. You get one point per level-up, plus 24 points from quests: up to 123 in total."
+        "de": "Der Passivbaum ist ein großes Netz aus Knoten mit dauerhaften Boni. Pro Stufenaufstieg bekommst du einen Punkt, dazu kommen zusätzliche Punkte aus Quests (in 0.5 waren es 24, die Zahl für 1.0 folgt).",
+        "en": "The passive tree is a huge web of nodes with permanent bonuses. You get one point per level-up, plus extra points from quests (24 in 0.5; the 1.0 number will follow)."
       },
       "body": [
         {
@@ -945,8 +960,8 @@
           "en": "There are different kinds of nodes: small nodes with small bonuses, attribute nodes (+5 to an attribute of your choice), Notables (bigger nodes with strong effects, usually at the end of a small cluster), Jewel sockets for jewels, and Keystones, which fundamentally change how you play and often come with a downside."
         },
         {
-          "de": "Aus Quests bekommst du zusätzlich 24 Passivpunkte (je 2 aus Büchern wie dem Book of Specialisation). Sie heißen Weapon Set Passive Skill Points, weil du sie auch auf Knoten setzen kannst, die nur mit einem bestimmten Waffenset gelten. Details stehen bei den Weapon-Set-Punkten.",
-          "en": "From quests you get 24 extra passive points (2 each from books like the Book of Specialisation). They're called Weapon Set Passive Skill Points because you can also put them on nodes that only apply with a specific weapon set. Details are in the Weapon Set Points entry."
+          "de": "Aus Quests bekommst du zusätzliche Passivpunkte (je 2 aus Büchern wie dem Book of Specialisation). Sie heißen Weapon Set Passive Skill Points, weil du sie auch auf Knoten setzen kannst, die nur mit einem bestimmten Waffenset gelten. Details stehen bei den Weapon-Set-Punkten.",
+          "en": "From quests you get extra passive points (2 each from books like the Book of Specialisation). They're called Weapon Set Passive Skill Points because you can also put them on nodes that only apply with a specific weapon set. Details are in the Weapon Set Points entry."
         },
         {
           "de": "Häufige Anfängerfehler: Punkte nicht verteilen, ziellos überall ein bisschen nehmen, oder Leben und Verteidigung ganz ignorieren. Ein guter Plan ist: einen Weg zu Notables wählen, die deinen Hauptskill stärken, und unterwegs Leben bzw. Verteidigung mitnehmen. Fehler kannst du gegen Gold korrigieren (Respec).",
@@ -987,17 +1002,17 @@
         "zone": "hunting-grounds-2"
       },
       "summary": {
-        "de": "Bestimmte Quests geben ein Book of Specialisation (oder ähnliche Items): Rechtsklick gibt 2 zusätzliche Passivpunkte, die du normal oder für Waffenset 1 bzw. 2 verteilen kannst. In der Kampagne gibt es 24 davon.",
-        "en": "Certain quests give a Book of Specialisation (or similar items): right-clicking it grants 2 extra passive points that you can spend normally or for weapon set 1 or 2. There are 24 of them in the campaign."
+        "de": "Bestimmte Quests geben ein Book of Specialisation (oder ähnliche Items): Rechtsklick gibt 2 zusätzliche Passivpunkte, die du normal oder für Waffenset 1 bzw. 2 verteilen kannst. In Akt 1 bis 4 gibt es 16 davon, Akt 5 und 6 folgen.",
+        "en": "Certain quests give a Book of Specialisation (or similar items): right-clicking it grants 2 extra passive points that you can spend normally or for weapon set 1 or 2. Acts 1 to 4 give 16 of them; Acts 5 and 6 will follow."
       },
       "body": [
         {
-          "de": "Weapon Set Passive Skill Points sind eine Besonderheit von PoE2. Du bekommst sie als Quest-Belohnung, meist als Gegenstand Book of Specialisation mit dem Text „Right-click to gain two Weapon Set Passive Skill Points“. Laut Wiki gibt es über die Kampagne verteilt 24 solcher Punkte, je zwei pro Quelle, in allen vier Akten und den Interludes. Die ersten zwei stammen in Akt 1 vom Boss The Crowbell.",
-          "en": "Weapon Set Passive Skill Points are a PoE2-specific feature. You get them as quest rewards, usually as a Book of Specialisation item with the text \"Right-click to gain two Weapon Set Passive Skill Points\". According to the wiki there are 24 of these points spread across the campaign, two per source, in all four acts and the interludes. The first two come from the boss The Crowbell in Act 1."
+          "de": "Weapon Set Passive Skill Points sind eine Besonderheit von PoE2. Du bekommst sie als Quest-Belohnung, meist als Gegenstand Book of Specialisation mit dem Text „Right-click to gain two Weapon Set Passive Skill Points“. In 0.5 gab es 24 solcher Punkte, je zwei pro Quelle, verteilt auf die vier Akte und die Interludes. Die Interludes sind in 1.0 entfallen. Akt 1 bis 4 geben weiterhin je 4 Punkte, wie viele Akt 5 und 6 dazugeben, tragen wir nach. Die ersten zwei stammen in Akt 1 vom Boss The Crowbell.",
+          "en": "Weapon Set Passive Skill Points are a PoE2-specific feature. You get them as quest rewards, usually as a Book of Specialisation item with the text \"Right-click to gain two Weapon Set Passive Skill Points\". In 0.5 there were 24 of these points, two per source, spread across the four acts and the interludes. The interludes were removed in 1.0. Acts 1 to 4 still give 4 points each; how many Acts 5 and 6 add will be filled in later. The first two come from the boss The Crowbell in Act 1."
         },
         {
-          "de": "Die Punkte kommen zusätzlich zu deinen Levelpunkten (bis zu 99 aus Stufen plus 24 aus Quests, also 123). Du kannst sie wie normale Punkte verteilen oder auf Knoten setzen, die nur gelten, solange Waffenset 1 bzw. Waffenset 2 aktiv ist. So nutzt du etwa für einen Bogen andere Knoten als für eine Nahkampfwaffe. Für Set 1 und Set 2 gibt es getrennte Kontingente. Keystones und Jewel-Sockel lassen sich keinem Set zuordnen.",
-          "en": "These points come on top of your level-up points (up to 99 from levels plus 24 from quests, so 123). You can spend them like normal points or on nodes that only apply while weapon set 1 or weapon set 2 is active. That way you can use different nodes for a bow than for a melee weapon. Set 1 and set 2 have separate pools. Keystones and Jewel sockets can't be assigned to a set."
+          "de": "Die Punkte kommen zusätzlich zu deinen Levelpunkten (bis zu 99 aus Stufen plus die Quest-Punkte). Du kannst sie wie normale Punkte verteilen oder auf Knoten setzen, die nur gelten, solange Waffenset 1 bzw. Waffenset 2 aktiv ist. So nutzt du etwa für einen Bogen andere Knoten als für eine Nahkampfwaffe. Für Set 1 und Set 2 gibt es getrennte Kontingente. Keystones und Jewel-Sockel lassen sich keinem Set zuordnen.",
+          "en": "These points come on top of your level-up points (up to 99 from levels plus the quest points). You can spend them like normal points or on nodes that only apply while weapon set 1 or weapon set 2 is active. That way you can use different nodes for a bow than for a melee weapon. Set 1 and set 2 have separate pools. Keystones and Jewel sockets can't be assigned to a set."
         },
         {
           "de": "Für Anfänger gilt: Bücher immer einsammeln und sofort per Rechtsklick benutzen. Die Aufteilung auf zwei Sets lohnt sich vor allem, wenn du wirklich mit zwei unterschiedlichen Waffen spielst und die Skills im Skill-Fenster dem passenden Set zugeordnet hast.",
@@ -1037,8 +1052,8 @@
         "zone": "freythorn"
       },
       "summary": {
-        "de": "Spirit ist eine Ressource, die dauerhafte Buffs, permanente Diener und auslösende Meta-Gems aktiviert. Charaktere starten ohne Spirit; dauerhaft gibt es ihn aus drei Quest-Belohnungen und von Ausrüstung.",
-        "en": "Spirit is a resource that powers persistent buffs, permanent minions and triggering Meta Gems. Characters start without Spirit; you gain it permanently from three quest rewards and from gear."
+        "de": "Spirit ist eine Ressource, die dauerhafte Buffs, permanente Diener und auslösende Meta-Gems aktiviert. Charaktere starten ohne Spirit; dauerhaft gibt es ihn aus Quest-Belohnungen und von Ausrüstung.",
+        "en": "Spirit is a resource that powers persistent buffs, permanent minions and triggering Meta Gems. Characters start without Spirit; you gain it permanently from quest rewards and from gear."
       },
       "body": [
         {
@@ -1046,8 +1061,8 @@
           "en": "Spirit isn't spent like mana, it's reserved: every active Spirit skill takes up a fixed portion of your Spirit for as long as it's switched on. This includes persistent buffs (from Spirit Gems), permanent minions such as skeletons or companions, and Meta Gems that trigger skills automatically. According to the wiki, characters start with no Spirit."
         },
         {
-          "de": "Dauerhaften Spirit gibt es in der Kampagne von drei Bossen, jeweils als Schädel, den du benutzt: Gembloom Skull von The King in the Mists in Freythorn (Akt 1, +30), Gemrot Skull von Ignagduk, the Bog Witch in The Azak Bog (Akt 3, +30) und Gemcrust Skull von Lythara, the Wayward Spear in Kriar Village (Interlude Doryani's Contingency, +40). Dazu kommt Spirit von Ausrüstung: Zepter, bestimmte Körperrüstungen und Amulette können Spirit geben.",
-          "en": "In the campaign, permanent Spirit comes from three bosses, each as a skull you use: the Gembloom Skull from The King in the Mists in Freythorn (Act 1, +30), the Gemrot Skull from Ignagduk, the Bog Witch in The Azak Bog (Act 3, +30) and the Gemcrust Skull from Lythara, the Wayward Spear in Kriar Village (Interlude Doryani's Contingency, +40). On top of that there's Spirit from gear: sceptres, certain body armours and amulets can grant Spirit."
+          "de": "Dauerhaften Spirit gibt es in der Kampagne unter anderem von Bossen, jeweils als Schädel, den du benutzt: Gembloom Skull von The King in the Mists in Freythorn (Akt 1, +30), Gemrot Skull von Ignagduk, the Bog Witch in The Azak Bog (Akt 3, +30). Der dritte Schädel (+40 von Lythara) lag in einem Interlude, das es in 1.0 nicht mehr gibt. Spirit-Belohnungen in Akt 5 und 6 tragen wir nach. Dazu kommt Spirit von Ausrüstung: Zepter, bestimmte Körperrüstungen und Amulette können Spirit geben.",
+          "en": "In the campaign, permanent Spirit comes from bosses, among others, each as a skull you use: the Gembloom Skull from The King in the Mists in Freythorn (Act 1, +30), the Gemrot Skull from Ignagduk, the Bog Witch in The Azak Bog (Act 3, +30). The third skull (+40 from Lythara) was in an Interlude that no longer exists in 1.0. Spirit rewards in Acts 5 and 6 will be added later. On top of that there's Spirit from gear: sceptres, certain body armours and amulets can grant Spirit."
         },
         {
           "de": "Für Builds mit Dienern ist Spirit die wichtigste Ressource, denn mehr Spirit heißt mehr oder stärkere Diener. Aber auch alle anderen Charaktere profitieren: Ein dauerhafter Buff kostet nach dem Einschalten nichts mehr und macht dich dauerhaft stärker.",
@@ -1099,12 +1114,12 @@
           "en": "There are four resistances: fire, cold, lightning (together the elemental resistances) and chaos. A resistance of 40% means you take 40% less damage of that type. According to the wiki, the normal maximum is 75%; special bonuses can raise it to at most 90%. Negative values increase the damage you take."
         },
         {
-          "de": "Die wichtige Falle: Mit dem Fortschritt der Kampagne bekommst du Abzüge auf deine Elementarwiderstände. Laut Wiki gelten ungefähr ab Ende jedes Akts −10 %: in Akt 2 −10 %, in Akt 3 −20 %, in Akt 4 −30 %. In den Interludes richtet sich der Abzug nach der Gebietsstufe (−40 % bzw. −50 %), und im Endgame beträgt er insgesamt −60 %. Wer seine Widerstände nicht nachrüstet, nimmt plötzlich viel mehr Elementarschaden.",
-          "en": "The important trap: as you progress through the campaign, you receive penalties to your elemental resistances. According to the wiki, roughly from the end of each act a -10% applies: -10% in Act 2, -20% in Act 3, -30% in Act 4. In the interludes the penalty depends on the area level (-40% or -50%), and in the endgame it's -60% in total. If you don't keep upgrading your resistances, you'll suddenly take a lot more elemental damage."
+          "de": "Die wichtige Falle: Mit dem Fortschritt der Kampagne bekommst du Abzüge auf deine Elementarwiderstände. Laut Wiki gelten ungefähr ab Ende jedes Akts −10 %: in Akt 2 −10 %, in Akt 3 −20 %, in Akt 4 −30 %. Wie hoch er in Akt 5 und 6 ist, steht noch aus (in 0.5 stieg er in den Interludes auf −40 % bzw. −50 %). Im Endgame beträgt er insgesamt −60 %. Wer seine Widerstände nicht nachrüstet, nimmt plötzlich viel mehr Elementarschaden.",
+          "en": "The important trap: as you progress through the campaign, you receive penalties to your elemental resistances. According to the wiki, roughly from the end of each act a -10% applies: -10% in Act 2, -20% in Act 3, -30% in Act 4. What it is in Acts 5 and 6 isn't known yet (in 0.5 it rose to -40% or -50% in the interludes). In the endgame it's -60% in total. If you don't keep upgrading your resistances, you'll suddenly take a lot more elemental damage."
         },
         {
-          "de": "Quellen: vor allem Ausrüstung (Ringe, Amulette, Gürtel, Rüstung), Passivknoten, Runen in Sockeln, und dauerhafte Quest-Belohnungen. Laut Wiki: +10 % Kälte von Beira of the Rotten Pack in Clearfell (Akt 1), +10 % Blitz von den Sisters of Garukhan in The Spires of Deshar (Akt 2), +10 % Feuer von Blackjaw, the Remnant im Jiquani's Machinarium (Akt 3) sowie weitere Boni in Akt 4 und den Interludes.",
-          "en": "Sources: mainly gear (rings, amulets, belts, armour), passive nodes, runes in sockets, and permanent quest rewards. According to the wiki: +10% cold from Beira of the Rotten Pack in Clearfell (Act 1), +10% lightning from the Sisters of Garukhan in The Spires of Deshar (Act 2), +10% fire from Blackjaw, the Remnant in Jiquani's Machinarium (Act 3), plus further bonuses in Act 4 and the interludes."
+          "de": "Quellen: vor allem Ausrüstung (Ringe, Amulette, Gürtel, Rüstung), Passivknoten, Runen in Sockeln, und dauerhafte Quest-Belohnungen. Laut Wiki: +10 % Kälte von Beira of the Rotten Pack in Clearfell (Akt 1), +10 % Blitz von den Sisters of Garukhan in The Spires of Deshar (Akt 2), +10 % Feuer von Blackjaw, the Remnant im Jiquani's Machinarium (Akt 3) sowie die Tattoos in Akt 4.",
+          "en": "Sources: mainly gear (rings, amulets, belts, armour), passive nodes, runes in sockets, and permanent quest rewards. According to the wiki: +10% cold from Beira of the Rotten Pack in Clearfell (Act 1), +10% lightning from the Sisters of Garukhan in The Spires of Deshar (Act 2), +10% fire from Blackjaw, the Remnant in Jiquani's Machinarium (Act 3), plus the Tattoos in Act 4."
         },
         {
           "de": "Faustregel für Anfänger: Bringe die drei Elementarwiderstände im Endgame auf 75 %. In der Kampagne solltest du sie im Blick behalten und nach jedem Akt nachrüsten. Chaoswiderstand ist anfangs weniger wichtig, wird im Endgame aber zunehmend relevant.",
@@ -1741,8 +1756,8 @@
           "en": "Charms work like automatic flasks: you can't activate them yourself. As soon as their condition is met and they have enough charges, they're used automatically and take effect for a set duration. Examples from the wiki: Thawing Charm (when you're Frozen), Grounding Charm (when you're Shocked), Dousing Charm (when you're Ignited), Staunching Charm (when Bleeding), Antidote Charm (when Poisoned), Stone Charm (when Stunned), Ruby, Sapphire and Topaz Charm (when you're hit by fire, cold or lightning damage) and Golden Charm (when you kill a rare or unique monster)."
         },
         {
-          "de": "Die Zahl der Charm-Plätze kommt vor allem vom Gürtel. Gürtel geben 1 bis 3 Plätze: Gürtel mit niedriger Gegenstandsstufe haben nur einen Platz, ab Gegenstandsstufe 30 sind bis zu 2 und ab 60 bis zu 3 Plätze möglich. Zusätzlich gibt die Quest Ancient Vows in Akt 2 dauerhaft einen weiteren Charm-Platz. Mehr als 3 Charms gleichzeitig gehen nicht.",
-          "en": "The number of charm slots comes mainly from your belt. Belts give 1 to 3 slots: belts with a low item level only have one slot, from item level 30 up to 2 are possible, and from 60 up to 3. In addition, the quest Ancient Vows in Act 2 permanently grants one extra charm slot. You can never have more than 3 charms at once."
+          "de": "Die Zahl der Charm-Plätze kommt vor allem vom Gürtel. Seit 1.0 gibt der Gürtel-Implicit +1 bis +2 Plätze (vorher +1 bis +3). Weitere Plätze gibt es durch die Quest Ancient Vows in Akt 2 und die Rune of Liberation (früher Rune of Acrobatics) in einer Waffe. Höchstens 6 Charms gleichzeitig sind möglich (vorher 3).",
+          "en": "The number of charm slots comes mainly from your belt. Since 1.0 the belt implicit grants +1 to +2 slots (previously +1 to +3). You get more from the quest Ancient Vows in Act 2 and from the Rune of Liberation (formerly Rune of Acrobatics) in a weapon. You can have at most 6 charms at once (previously 3)."
         },
         {
           "de": "Ladungen bekommen Charms wie Fläschchen: durch getötete Monster, an Checkpoints und an Brunnen. Nimmst du einen Charm ab, verliert er alle Ladungen.",
@@ -2051,8 +2066,8 @@
     {
       "id": "reforge-bench",
       "title": {
-        "de": "Reforging Bench (3 zu 1)",
-        "en": "Reforging Bench (3-to-1)"
+        "de": "Forgemaster's Bench (3 zu 1)",
+        "en": "Forgemaster's Bench (3 to 1)"
       },
       "category": "crafting",
       "introducedIn": {
@@ -2060,13 +2075,13 @@
         "zone": "ziggurat-encampment-4"
       },
       "summary": {
-        "de": "An der Reforging Bench werden drei Gegenstände desselben Grundtyps und derselben Seltenheit zu einem neuen, zufällig ausgewürfelten Gegenstand. Freigeschaltet in Akt 3 mit The Hammer of Kamasa (Quest Treasures of Utzaal).",
-        "en": "At the Reforging Bench, three items of the same base type and rarity become one new, randomly rolled item. Unlocked in Act 3 with The Hammer of Kamasa (quest Treasures of Utzaal)."
+        "de": "An der Forgemaster's Bench werden drei Gegenstände desselben Grundtyps und derselben Seltenheit zu einem neuen, zufällig ausgewürfelten Gegenstand. Freigeschaltet in Akt 3 mit The Hammer of Kamasa (Quest Treasures of Utzaal).",
+        "en": "At the Forgemaster's Bench, three items of the same base type and rarity become one new, randomly rolled item. Unlocked in Act 3 with The Hammer of Kamasa (quest Treasures of Utzaal)."
       },
       "body": [
         {
-          "de": "Die Reforging Bench ist eine zweite Werkbank. Laut Wiki schaltest du sie frei, indem du die Quest Treasures of Utzaal abschließt und The Hammer of Kamasa zu Oswald in Akt 3 bringst. Danach steht sie in Städten und Hideouts.",
-          "en": "The Reforging Bench is a second crafting bench. According to the wiki, you unlock it by completing the quest Treasures of Utzaal and bringing The Hammer of Kamasa to Oswald in Act 3. After that it's available in towns and hideouts."
+          "de": "Die Forgemaster's Bench ist eine zweite Werkbank. Laut Wiki schaltest du sie frei, indem du die Quest Treasures of Utzaal abschließt und The Hammer of Kamasa zu Oswald in Akt 3 bringst. Danach steht sie in Städten und Hideouts. Bis Version 0.5 hieß sie Reforging Bench.",
+          "en": "The Forgemaster's Bench is a second crafting bench. According to the wiki, you unlock it by completing the quest Treasures of Utzaal and bringing The Hammer of Kamasa to Oswald in Act 3. After that it's available in towns and hideouts. Until version 0.5 it was called the Reforging Bench."
         },
         {
           "de": "Das Prinzip ist „3 zu 1“: Drei Gegenstände desselben Grundtyps und derselben Seltenheit werden zerstört, und du bekommst einen neuen Gegenstand dieses Grundtyps und dieser Seltenheit. Eigenschaften, Sockel und Qualität werden dabei neu ausgewürfelt; die Gegenstandsstufe richtet sich nach dem niedrigsten der drei. Die Gegenstände müssen identifiziert sein, dürfen nicht korrumpiert sein, und normale (weiße) Ausrüstung geht nicht.",
@@ -2123,8 +2138,8 @@
           "en": "Sockets on gear in PoE2 are for augments, not gems (gems go in the skill window). Augments are mainly runes and Soul Cores. You put them into a free socket on a weapon or armour piece, and their effect applies to that item. You add a new socket with an Artificer's Orb; you get the shards for it by salvaging items with sockets."
         },
         {
-          "de": "Runen wirken je nach Gegenstand unterschiedlich. Beispiel laut Wiki: Eine Lesser Desert Rune gibt auf einer Kampfwaffe zusätzlichen Feuerschaden, auf Zauberstab oder Stab einen Anteil des Schadens als zusätzlichen Feuerschaden und auf Rüstung +10 % Feuerwiderstand. Entsprechend gibt es Runen für Kälte (Glacial), Blitz (Storm) und weitere Werte. Runen haben Stufen (Lesser, normal, Greater, Perfect), die du an der Reforging Bench hochstufen kannst.",
-          "en": "Runes work differently depending on the item. Example according to the wiki: a Lesser Desert Rune gives added fire damage on a martial weapon, a portion of damage as extra fire damage on a wand or staff, and +10% fire resistance on armour. Likewise there are runes for cold (Glacial), lightning (Storm) and other stats. Runes have tiers (Lesser, normal, Greater, Perfect), which you can upgrade at the Reforging Bench."
+          "de": "Runen wirken je nach Gegenstand unterschiedlich. Beispiel laut Wiki: Eine Lesser Desert Rune gibt auf einer Kampfwaffe zusätzlichen Feuerschaden, auf Zauberstab oder Stab einen Anteil des Schadens als zusätzlichen Feuerschaden und auf Rüstung +10 % Feuerwiderstand. Entsprechend gibt es Runen für Kälte (Glacial), Blitz (Storm) und weitere Werte. Runen haben Stufen (Lesser, normal, Greater, Perfect), die du an der Forgemaster's Bench hochstufen kannst.",
+          "en": "Runes work differently depending on the item. Example according to the wiki: a Lesser Desert Rune gives added fire damage on a martial weapon, a portion of damage as extra fire damage on a wand or staff, and +10% fire resistance on armour. Likewise there are runes for cold (Glacial), lightning (Storm) and other stats. Runes have tiers (Lesser, normal, Greater, Perfect), which you can upgrade at the Forgemaster's Bench."
         },
         {
           "de": "Soul Cores sind stärkere Augments mit besonderen Effekten. Sie stammen unter anderem aus der Trial of Chaos und Vaal-Inhalten. Eine eingesetzte Rune kannst du laut Wiki nicht zurückholen, aber durch ein anderes Augment ersetzen (überschreiben).",
@@ -2614,8 +2629,8 @@
           "en": "Every map needs a Waystone, which is consumed when you open it. The Waystone's tier determines the area level. Map bosses drop new Waystones; with luck and the right Atlas nodes, higher ones too. Since 0.5 there are fixed locations: Precursor Towers reveal a large area when completed, hubs for Breach, Delirium, Ritual, Expedition and Fate of the Vaal sit around the starting point, and after the first tower the Precursor Fortress rises."
         },
         {
-          "de": "Die Fortress ist der Kern der Endgame-Story (Origins of Divinity). Laut den 0.5-Patchnotes geben Maps in der Fortress Punkte für den Atlas-Passivbaum und ersetzen damit die frühere Art, Atlaspunkte zu verdienen. Der Atlasbaum hat über 300 Knoten und kann komplett ausgebaut werden. Er verändert alle Maps, etwa mehr Waystones oder mehr seltene Monster. Dazu kommen die Masters of the Atlas (Jado, Hilda, Doryani) mit eigenen Fähigkeiten.",
-          "en": "The Fortress is the core of the endgame story (Origins of Divinity). According to the 0.5 patch notes, maps in the Fortress give points for the Atlas passive tree, replacing the old way of earning Atlas points. The Atlas tree has over 300 nodes and can be fully completed. It changes all your maps, for example more Waystones or more rare monsters. On top of that come the Masters of the Atlas (Jado, Hilda, Doryani) with their own abilities."
+          "de": "Die Fortress ist der Kern der Endgame-Story (Origins of Divinity). Seit 1.0 ist der Atlas-Passivbaum deutlich kleiner: Mit 75 Punkten ist er komplett ausgebaut. Punkte gibt es nur noch aus Fortress-Karten mit Symbol und aus Quest-Zielen. Es gibt deutlich mehr Punkte als nötig, die meisten dieser Karten sind also optional. Der Baum verändert alle Maps, etwa mehr Waystones oder mehr seltene Monster. Manche Knoten, die Karten schwerer machen, sind jetzt Wahlknoten. Dazu kommen die Masters of the Atlas (Jado, Hilda, Doryani) mit eigenen Fähigkeiten.",
+          "en": "The Fortress is the core of the endgame story (Origins of Divinity). Since 1.0 the Atlas passive tree is much smaller: 75 points allocate all of it. Points now only come from Fortress maps with icons and from quest objectives. There are far more points available than needed, so most of these maps are optional. The tree changes all your maps, for example more Waystones or more rare monsters. Some nodes that make maps harder are now choice nodes. On top of that come the Masters of the Atlas (Jado, Hilda, Doryani) with their own abilities."
         },
         {
           "de": "Für Anfänger: Laufe nicht jede Map komplett leer, sondern nimm mit, was auf dem Weg liegt, und töte den Boss. Folge der Story-Questreihe, sie führt dich sinnvoll durch das Endgame. Häufige Fehler: ohne Lootfilter mappen, Widerstände nach dem −60-%-Abzug nicht auffüllen, und nach mehreren Toden stur auf zu hoher Stufe weiterspielen.",
@@ -2661,8 +2676,8 @@
       },
       "body": [
         {
-          "de": "Du legst einen Waystone in das Map Device und öffnest damit eine Map auf dem gewählten Atlas-Knoten. Der Waystone wird dabei verbraucht. Seine Stufe bestimmt die Gebietsstufe: Tier 1 entspricht Gebietsstufe 65, jede höhere Stufe ist schwerer und lohnender. Höhere Waystones bekommst du von Map-Bossen, über den Atlasbaum und an der Reforging Bench (drei gleicher Stufe ergeben einen eine Stufe höher).",
-          "en": "You place a Waystone in the Map Device and use it to open a map on the selected Atlas node. The Waystone is consumed in the process. Its tier determines the area level: Tier 1 equals area level 65, and each higher tier is harder and more rewarding. You get higher Waystones from map bosses, through the Atlas tree and at the Reforging Bench (three of the same tier make one a tier higher)."
+          "de": "Du legst einen Waystone in das Map Device und öffnest damit eine Map auf dem gewählten Atlas-Knoten. Der Waystone wird dabei verbraucht. Seine Stufe bestimmt die Gebietsstufe: Tier 1 entspricht Gebietsstufe 65, jede höhere Stufe ist schwerer und lohnender. Höhere Waystones bekommst du von Map-Bossen, über den Atlasbaum und an der Forgemaster's Bench (drei gleicher Stufe ergeben einen eine Stufe höher).",
+          "en": "You place a Waystone in the Map Device and use it to open a map on the selected Atlas node. The Waystone is consumed in the process. Its tier determines the area level: Tier 1 equals area level 65, and each higher tier is harder and more rewarding. You get higher Waystones from map bosses, through the Atlas tree and at the Forgemaster's Bench (three of the same tier make one a tier higher)."
         },
         {
           "de": "Waystones können wie Ausrüstung magisch oder selten sein und tragen Modifikatoren. Diese machen Monster stärker oder dich schwächer, erhöhen aber Beute und Erfahrung. Seit 0.5 müssen Waystones identifiziert sein, bevor du sie im Map Device benutzen kannst. Je mehr Modifikatoren, desto weniger Portale bzw. Wiederbelebungen hast du in der Map.",
@@ -2683,8 +2698,8 @@
           "en": "Identify Waystones before use. Since 0.5, unidentified ones can't be activated."
         },
         {
-          "de": "Drei Waystones gleicher Stufe an der Reforging Bench ergeben einen Waystone eine Stufe höher.",
-          "en": "Three Waystones of the same tier at the Reforging Bench make one Waystone a tier higher."
+          "de": "Drei Waystones gleicher Stufe an der Forgemaster's Bench ergeben einen Waystone eine Stufe höher.",
+          "en": "Three Waystones of the same tier at the Forgemaster's Bench make one Waystone a tier higher."
         },
         {
           "de": "Wenn dir Waystones ausgehen: niedrigere Stufen laufen und Atlas-Knoten für mehr Waystone-Drops nehmen.",
@@ -2715,8 +2730,8 @@
       },
       "body": [
         {
-          "de": "Nach Abschluss der Kampagne kommst du in die Ziggurat Refuge. Sie ersetzt ab jetzt die Akt-Städte. Hier findest du Truhe, Wegpunkt, Brunnen, Salvage Bench, Reforging Bench und das Map Device, über das du den Atlas betrittst.",
-          "en": "After finishing the campaign you arrive at the Ziggurat Refuge. From now on it replaces the act towns. Here you'll find your stash, a waypoint, a Well, the Salvage Bench, the Reforging Bench and the Map Device, which you use to enter the Atlas."
+          "de": "Nach Abschluss der Kampagne kommst du in die Ziggurat Refuge. Sie ersetzt ab jetzt die Akt-Städte. Hier findest du Truhe, Wegpunkt, Brunnen, Salvage Bench, Forgemaster's Bench und das Map Device, über das du den Atlas betrittst.",
+          "en": "After finishing the campaign you arrive at the Ziggurat Refuge. From now on it replaces the act towns. Here you'll find your stash, a waypoint, a Well, the Salvage Bench, the Forgemaster's Bench and the Map Device, which you use to enter the Atlas."
         },
         {
           "de": "Wichtige NPCs (laut den Endgame-Quellen dieses Guides): The Hooded One und Doryani, bei dem die Endgame-Questreihe beginnt und der Waystones verkauft und identifiziert; Händler für Ausrüstung; und Ange, die Glücksspiel, die Currency Exchange und den Wechsel des Hideouts anbietet.",
@@ -2901,6 +2916,10 @@
         {
           "de": "Gescheitert? Der Quest-Schlüssel Balbala's Barya kommt zurück. Ausrüstung verbessern und erneut versuchen.",
           "en": "Failed? The quest key Balbala's Barya comes back. Improve your gear and try again."
+        },
+        {
+          "de": "Neu in 1.0: Rattlecage, the Earthbreaker lässt beim ersten Sieg einen Uncut Spirit Gem fallen.",
+          "en": "New in 1.0: Rattlecage, the Earthbreaker drops an Uncut Spirit Gem the first time you defeat him."
         }
       ],
       "related": [
@@ -3181,8 +3200,8 @@
     {
       "id": "liga-mechanik",
       "title": {
-        "de": "Ligen und Liga-Mechaniken (0.5.x)",
-        "en": "Leagues and League Mechanics (0.5.x)"
+        "de": "Ligen und Liga-Mechaniken",
+        "en": "Leagues and League Mechanics"
       },
       "category": "liga",
       "introducedIn": {
@@ -3190,8 +3209,8 @@
         "zone": "clearfell"
       },
       "summary": {
-        "de": "Jede Liga bringt eine eigene Zusatzmechanik. In 0.5 laufen die Liga Runes of Aldur (Remnants, Verisium, Runic Ward) und seit 0.5.5 die Event-Liga Forbidden Rites (Rituale in jedem Kampagnengebiet). Gilt nur für die jeweilige Liga.",
-        "en": "Every league brings its own extra mechanic. In 0.5 the Runes of Aldur league is running (Remnants, Verisium, Runic Ward), and since 0.5.5 the Forbidden Rites event league (rituals in every campaign area). Applies only to the respective league."
+        "de": "Jede Liga bringt eine eigene Zusatzmechanik. Zum Release von 1.0 startet die Liga Conquerors of Wraeclast mit Armeen, Festungen und Belagerungen. Gilt nur für die jeweilige Liga.",
+        "en": "Every league brings its own extra mechanic. With the 1.0 release, the Conquerors of Wraeclast league starts, with armies, strongholds and sieges. Applies only to the respective league."
       },
       "body": [
         {
@@ -3199,16 +3218,12 @@
           "en": "Path of Exile 2 runs in leagues: with every major patch a new league starts with a fresh economy in which everyone begins from zero. Each league brings its own extra mechanic that shows up everywhere in the campaign and the endgame. There's also the permanent Standard league as well as variants like Hardcore (a death is permanent, and the character moves to Standard) and Solo Self-Found (no trading, no parties). Important: everything in this entry is league-specific and may be missing or work differently in the next league."
         },
         {
-          "de": "Runes of Aldur (Liga von Patch 0.5 „Return of the Ancients“, Start 29.05.2026): In vielen Gebieten stehen Remnants, uralte Steine mit 2 bis 10 Plätzen. Du gravierst Runenformen (Runeshapes) ein; die Kombination bestimmt, welchen Gegenstand du herstellst und wie die Begegnung abläuft. Danach erweckt der Remnant Monster in Wellen, die du besiegen musst, um die Belohnung zu erhalten. Mehr Plätze und mehr Runen bedeuten schwerere Wellen mit zusätzlichen Modifikatoren, aber bessere Belohnungen. Der NPC Farrow begleitet dich mit eigenen Quests durch die Kampagne und schaltet die Funktionen nach und nach frei.",
-          "en": "Runes of Aldur (league of patch 0.5 \"Return of the Ancients\", launched 29 May 2026): many areas contain Remnants, ancient stones with 2 to 10 slots. You engrave Runeshapes into them; the combination determines which item you create and how the encounter plays out. The Remnant then awakens monsters in waves that you have to defeat to get the reward. More slots and more runes mean harder waves with extra modifiers, but better rewards. The NPC Farrow accompanies you through the campaign with quests of his own and gradually unlocks the features."
+          "de": "Conquerors of Wraeclast (Liga zum Release von 1.0, Start 11.12.2026): Mit Varric und seiner Söldnerarmee eroberst du Wraeclast. In der Kampagne sind Vorratslager versteckt, die von Monstern bewacht werden: Besiege sie und bring die Vorräte zu Varric. Über 70 neue Orte bieten Truppen zum Anwerben und eigene Missionen. In Schlachten kämpfst du dich zu den hinteren Reihen des Gegners durch und schaltest die stärksten Feinde aus, damit deine Truppen gewinnen.",
+          "en": "Conquerors of Wraeclast (league of the 1.0 release, launched 11 Dec 2026): together with Varric and his mercenary army you conquer Wraeclast. Supply caches guarded by monsters are hidden in the campaign: defeat the guards and bring the supplies to Varric. Over 70 new points of interest offer troops to recruit and missions of their own. In battles you cut your way into the enemy's back lines and take out the toughest foes so your troops win."
         },
         {
-          "de": "Aus den Begegnungen stammt das Metall Verisium. Damit kannst du Rüstungen beim Runeforging bearbeiten: Sie erhalten Runic Ward, eine besondere Schutzschicht, die Schaden abfängt und dich vor dem Tod schützt, wenn dein Leben unter 1 fallen würde; sie regeneriert unabhängig von deinem Leben. Außerdem gibt es Kalguuran-Gems, die keine Attributanforderungen haben, sowie neue Runen, Alloys und Fluxes für Ausrüstung. Im Endgame geht es mit Farrow auf eine Expedition übers Meer zu neuen Inseln.",
-          "en": "The encounters yield the metal Verisium. With it you can work on armour through Runeforging: it gains Runic Ward, a special protective layer that absorbs damage and saves you from death if your life would drop below 1; it regenerates independently of your life. There are also Kalguuran gems, which have no attribute requirements, as well as new runes, Alloys and Fluxes for gear. In the endgame, Farrow takes you on an expedition across the sea to new islands."
-        },
-        {
-          "de": "Forbidden Rites (Event-Liga von Patch 0.5.5, Start 04.09.2026, eigene Wirtschaft, läuft parallel zu Runes of Aldur): In jedem Kampagnengebiet gibt es eine Ritual-Begegnung. Du tötest die Monster im Kreis eines Ritual-Altars, aktivierst ihn, und die besiegten Monster stehen gestärkt wieder auf. Für den erneuten Sieg erhältst du Tribute, das du am Altar gegen Belohnungen (Favours) eintauschst, in der Kampagne vor allem Währung und Ausrüstung zum Leveln. Zweimal pro Akt und einmal pro Interlude liegen Gruppen von Effigies auf Boss-Kämpfen der Weltkarte: Besiegte Ritual-Bosse ziehen ins nächste Gebiet mit, die Wellen werden immer gefährlicher, und am Ende kaufst du mit Tribute liga-exklusive Uniques. Im Endgame öffnen Sacred Blooms den Viridian Wildwood, wo du Wisps sammelst, die die Monster einer Map stärker und lohnender machen.",
-          "en": "Forbidden Rites (event league of patch 0.5.5, launched 4 September 2026, with its own economy, running in parallel to Runes of Aldur): every campaign area has a Ritual encounter. You kill the monsters inside the circle of a Ritual altar, activate it, and the defeated monsters rise again, empowered. Beating them again earns you Tribute, which you exchange at the altar for rewards (Favours), in the campaign mainly currency and gear for levelling. Twice per act and once per interlude, groups of Effigies sit on boss fights on the world map: defeated Ritual bosses carry over into the next area, the waves get more and more dangerous, and at the end you spend Tribute on league-exclusive Uniques. In the endgame, Sacred Blooms open the Viridian Wildwood, where you collect Wisps that make a map's monsters stronger and more rewarding."
+          "de": "Im Endgame baust du mit Varric Festungen auf und schließt dich einer von drei Fraktionen an. In eroberten Burgen findest du Gold, Items und ein neues Material zum Reforging: Es ersetzt unerwünschte Modifikatoren durch zufällige Fractured-Modifikatoren. Kommandanten kannst du Truppen und Waystones geben, damit sie Karten für dich räumen. Gemeinsam mit deiner Fraktion kämpfst du um über 100 Burgen auf dem Atlas.",
+          "en": "In the endgame you build strongholds with Varric and join one of three factions. Captured castles hold gold, items and a new material for reforging: it replaces unwanted modifiers with random Fractured modifiers. You can give commanders troops and Waystones so they clear maps for you. Together with your faction you fight over more than 100 castles on the Atlas."
         }
       ],
       "tips": [
@@ -3217,12 +3232,8 @@
           "en": "Before starting, check in the character menu which league you're creating a character in. Event and league characters move to Standard when the league ends."
         },
         {
-          "de": "Forbidden Rites: Rituale in der Kampagne sind eine gute Quelle für Leveling-Währung und Ausrüstung. Nimm sie mit, solange sie dich nicht überfordern.",
-          "en": "Forbidden Rites: rituals in the campaign are a good source of levelling currency and gear. Do them as long as they don't overwhelm you."
-        },
-        {
-          "de": "Runes of Aldur: Kleine Remnants mit wenigen Runen sind für Anfänger sicherer. Große Kombinationen erzeugen deutlich härtere Wellen.",
-          "en": "Runes of Aldur: small Remnants with few runes are safer for beginners. Big combinations create much harder waves."
+          "de": "Conquerors of Wraeclast: Die Vorratslager in der Kampagne lohnen sich, wenn sie am Weg liegen. Sie sind optional.",
+          "en": "Conquerors of Wraeclast: the supply caches in the campaign are worth it when they're on your way. They are optional."
         },
         {
           "de": "Wenn eine Liga-Begegnung zu schwer ist, lass sie aus. Sie ist optional und blockiert die Kampagne nicht.",

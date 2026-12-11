@@ -1,6 +1,6 @@
 {
   "id": "endgame",
-  "order": 8,
+  "order": 7,
   "name": {
     "de": "Endgame",
     "en": "Endgame"
@@ -14,8 +14,8 @@
     90
   ],
   "summary": {
-    "de": "Nach der Kampagne landest du in der Ziggurat Refuge und betrittst über das Map Device den Atlas of Worlds. In Patch 0.5.5 führt die Storyline Origins of Divinity vom ersten Precursor Tower über die Precursor Fortress bis zu den Pinnacle-Bossen Arbiter of Ash und Arbiter of Divinity. Die Karten in der Fortress geben dir die Punkte für den Atlas-Passivbaum, die Liga-Mechaniken haben eigene Hubs und Questreihen. Nebenbei holst du die letzten Aufstiegspunkte, bringst deine Widerstände in Ordnung und lernst, mit Currency zu handeln.",
-    "en": "After the campaign you arrive in the Ziggurat Refuge and enter the Atlas of Worlds through the Map Device. In patch 0.5.5, the Origins of Divinity storyline takes you from the first Precursor Tower through the Precursor Fortress to the pinnacle bosses Arbiter of Ash and Arbiter of Divinity. Maps in the Fortress give you points for the Atlas passive tree, and the league mechanics have their own hubs and quest lines. Along the way you earn your last Ascendancy points, sort out your resistances and learn to trade currency."
+    "de": "Nach der Kampagne landest du in der Ziggurat Refuge und betrittst über das Map Device den Atlas of Worlds. Die Storyline Origins of Divinity vom ersten Precursor Tower über die Precursor Fortress bis zu den Pinnacle-Bossen Arbiter of Ash und Arbiter of Divinity. Die Karten in der Fortress geben dir die Punkte für den Atlas-Passivbaum, die Liga-Mechaniken haben eigene Hubs und Questreihen. Nebenbei holst du die letzten Aufstiegspunkte, bringst deine Widerstände in Ordnung und lernst, mit Currency zu handeln.",
+    "en": "After the campaign you arrive in the Ziggurat Refuge and enter the Atlas of Worlds through the Map Device. The Origins of Divinity storyline takes you from the first Precursor Tower through the Precursor Fortress to the pinnacle bosses Arbiter of Ash and Arbiter of Divinity. Maps in the Fortress give you points for the Atlas passive tree, and the league mechanics have their own hubs and quest lines. Along the way you earn your last Ascendancy points, sort out your resistances and learn to trade currency."
   },
   "recommended": {
     "level": 65,
@@ -32,8 +32,8 @@
       "en": "Always keep Fire, Cold and Lightning Resistance at 75% (−60% applies from area level 65). Chaos Resistance at least 0%, well into the positives before red maps."
     },
     {
-      "de": "Story zuerst: Precursor Tower → Fortress → Ancient Gateway → Burning Monolith → West- und Ost-Gateway → Enigma Chambers (ab Tier 10) → Arbiter of Ash. Fortress-Karten geben die Atlaspunkte.",
-      "en": "Story first: Precursor Tower → Fortress → Ancient Gateway → Burning Monolith → Western and Eastern Gateway → Enigma Chambers (Tier 10+) → Arbiter of Ash. Fortress maps give the Atlas points."
+      "de": "Story zuerst: Precursor Tower → Fortress → Ancient Gateway → Burning Monolith → West- und Ost-Gateway → Enigma Chambers (ab Tier 10) → Arbiter of Ash. Fortress-Karten mit Symbol und Quest-Ziele geben die Atlaspunkte (75 reichen für den ganzen Baum).",
+      "en": "Story first: Precursor Tower → Fortress → Ancient Gateway → Burning Monolith → Western and Eastern Gateway → Enigma Chambers (Tier 10+) → Arbiter of Ash. Fortress maps with icons and quest objectives give the Atlas points (75 fill the whole tree)."
     },
     {
       "de": "In jeder Karte direkt zum Map-Boss: Nur der Boss-Kill schließt die Karte ab. Waystones vorher identifizieren und Ersatz-Waystones bei Doryani kaufen.",
@@ -148,6 +148,16 @@
       "title": "BoostRoom: PoE 2 Forbidden Rites Endgame Guide (0.5.5)",
       "url": "https://boostroom.com/blog/poe-2-forbidden-rites-endgame-guide-maps-bosses-progression",
       "checked": "2026-10-26"
+    },
+    {
+      "title": "GGG: Path of Exile 2 Reveals New Shadow Class, Complete Campaign, and Conquerors of Wraeclast League",
+      "url": "https://www.pathofexile.com/forum/view-thread/4013917",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "GGG: Content Update 1.0.0 — Path of Exile 2: Full Release (Patch Notes)",
+      "url": "https://pathofexile2.com/community/post/683",
+      "checked": "2026-12-08"
     }
   ],
   "zones": [
@@ -169,8 +179,8 @@
           "kind": "main",
           "mechanic": "ziggurat-refuge",
           "beginner": {
-            "de": "Die Ziggurat Refuge ist die Stadt des Endgames. Hier stehen Truhe, Wegpunkt, Brunnen, Salvage Bench und Reforging Bench. Doryani verkauft Waystones und identifiziert Items, Zolin und Zelina verkaufen Ausrüstung, Ange bietet Glücksspiel, die Currency Exchange und den Hideout-Wechsel. Von hier aus geht es nur noch über das Map Device weiter, Akte gibt es keine mehr.",
-            "en": "The Ziggurat Refuge is the endgame town. It has your stash, a Waypoint, a well, the Salvage Bench and the Reforging Bench. Doryani sells Waystones and identifies items, Zolin and Zelina sell gear, and Ange offers gambling, the Currency Exchange and hideout switching. From here on you only progress through the Map Device; there are no more Acts."
+            "de": "Die Ziggurat Refuge ist die Stadt des Endgames. Hier stehen Truhe, Wegpunkt, Brunnen, Salvage Bench und Forgemaster's Bench. Doryani verkauft Waystones und identifiziert Items, Zolin und Zelina verkaufen Ausrüstung, Ange bietet Glücksspiel, die Currency Exchange und den Hideout-Wechsel. Von hier aus geht es nur noch über das Map Device weiter, Akte gibt es keine mehr.",
+            "en": "The Ziggurat Refuge is the endgame town. It has your stash, a Waypoint, a well, the Salvage Bench and the Forgemaster's Bench. Doryani sells Waystones and identifies items, Zolin and Zelina sell gear, and Ange offers gambling, the Currency Exchange and hideout switching. From here on you only progress through the Map Device; there are no more Acts."
           }
         },
         {
@@ -234,8 +244,8 @@
           },
           "kind": "tip",
           "beginner": {
-            "de": "Der Malus wurde in der Kampagne schrittweise erhöht (−10 % in Akt 2 bis −50 % in den späten Interludes). Im Endgame kommt der volle Malus von −60 %. Ein Widerstand von z. B. 20 % im Charakterfenster bedeutet, dass dich Elementarschaden deutlich härter trifft. Die Obergrenze liegt standardmäßig bei 75 %.",
-            "en": "The penalty went up step by step during the campaign (−10% in Act 2 up to −50% in the late Interludes). In the endgame you get the full −60% penalty. A resistance of, say, 20% in the character panel means Elemental damage hits you much harder. The cap is 75% by default."
+            "de": "Der Malus wurde in der Kampagne schrittweise erhöht (ab −10 % in Akt 2). Im Endgame kommt der volle Malus von −60 %. Ein Widerstand von z. B. 20 % im Charakterfenster bedeutet, dass dich Elementarschaden deutlich härter trifft. Die Obergrenze liegt standardmäßig bei 75 %.",
+            "en": "The penalty went up step by step during the campaign (from −10% in Act 2 onward). In the endgame you get the full −60% penalty. A resistance of, say, 20% in the character panel means Elemental damage hits you much harder. The cap is 75% by default."
           }
         }
       ],
@@ -247,6 +257,10 @@
         {
           "de": "Auf dem Atlas kannst du die Stadt anklicken, um per Wegpunkt hinzureisen (oder Strg+Klick auf den Schnellreise-Knopf am Rand des Atlas).",
           "en": "On the Atlas you can click the town to travel there via Waypoint (or Ctrl+click the quick travel button at the edge of the Atlas)."
+        },
+        {
+          "de": "Seit 1.0 erscheinen Liga-Inhalte am Anfang des Endgames seltener zufällig, damit der Einstieg ruhiger ist. Sobald du Waystones zusammen mit Tablets benutzt, gilt das nicht mehr.",
+          "en": "Since 1.0, league content appears randomly less often early in the endgame to smooth the transition. Once you use Waystones together with Tablets, this no longer applies."
         }
       ]
     },
@@ -320,8 +334,8 @@
         {
           "id": "maps-sustain",
           "text": {
-            "de": "Halte deinen Waystone-Vorrat: Lege 3 Waystones gleicher Stufe und Seltenheit in die Reforging Bench, um einen Waystone eine Stufe höher zu erhalten.",
-            "en": "Keep up your Waystone supply: put 3 Waystones of the same tier and rarity into the Reforging Bench to get one Waystone a tier higher."
+            "de": "Halte deinen Waystone-Vorrat: Lege 3 Waystones gleicher Stufe und Seltenheit in die Forgemaster's Bench, um einen Waystone eine Stufe höher zu erhalten.",
+            "en": "Keep up your Waystone supply: put 3 Waystones of the same tier and rarity into the Forgemaster's Bench to get one Waystone a tier higher."
           },
           "kind": "tip",
           "mechanic": "reforge-bench"
@@ -506,21 +520,21 @@
         {
           "id": "fortress-relays",
           "text": {
-            "de": "Schließe Karten in der Precursor Fortress ab und aktiviere am Ende jeweils das Precursor Relay. So bekommst du Punkte für den Atlas-Passivbaum.",
-            "en": "Complete maps in the Precursor Fortress and activate the Precursor Relay at the end of each. This earns you points for the Atlas passive tree."
+            "de": "Schließe in der Precursor Fortress die Karten mit Symbol ab und aktiviere am Ende jeweils das Precursor Relay. So bekommst du Punkte für den Atlas-Passivbaum.",
+            "en": "Complete the Precursor Fortress maps that have an icon and activate the Precursor Relay at the end of each. This earns you points for the Atlas passive tree."
           },
           "kind": "reward",
           "reward": {
             "type": "other",
             "label": {
-              "de": "Atlas-Passivpunkte (1+ pro Fortress-Karte)",
-              "en": "Atlas passive points (1+ per Fortress map)"
+              "de": "Atlas-Passivpunkte (Fortress-Karten mit Symbol)",
+              "en": "Atlas passive points (Fortress maps with icons)"
             },
             "permanent": true
           },
           "beginner": {
-            "de": "Seit 0.5 gibt es Atlaspunkte nur noch aus der Fortress: Jede Karte darin gibt mindestens einen Punkt, besondere Karten (Gateways, Enigma Chambers, Halls, Türme) mehr. Viele Fortress-Karten haben Ancient Modifiers, z. B. Karten voller Essences oder Strongboxes.",
-            "en": "Since 0.5, Atlas points only come from the Fortress: every map in it gives at least one point, special maps (Gateways, Enigma Chambers, Halls, towers) give more. Many Fortress maps have Ancient Modifiers, e.g. maps full of Essences or Strongboxes."
+            "de": "Seit 1.0 gibt es Atlaspunkte nur aus Fortress-Karten mit Symbol und aus Quest-Zielen. Insgesamt gibt es deutlich mehr Punkte, als der Baum braucht (75). Du musst also nicht jede Karte machen. Viele Fortress-Karten haben Ancient Modifiers, z. B. Karten voller Essences oder Strongboxes.",
+            "en": "Since 1.0, Atlas points only come from Fortress maps with icons and from quest objectives. There are far more points than the tree needs (75), so you don't have to do every map. Many Fortress maps have Ancient Modifiers, e.g. maps full of Essences or Strongboxes."
           }
         },
         {
@@ -590,12 +604,8 @@
       ],
       "tips": [
         {
-          "de": "Nimm in der Fortress immer den kürzesten Weg zum nächsten Story-Ziel. Die Fortress-Karten, die du auslässt, holst du später über den Arbiter of Divinity nach.",
-          "en": "In the Fortress, always take the shortest path to the next story objective. You'll catch up on the Fortress maps you skip later via the Arbiter of Divinity."
-        },
-        {
-          "de": "Seit 0.5.1 geben Fortress-Türme, Gateways, Enigma Chambers und Halls mehr Atlaspunkte.",
-          "en": "Since 0.5.1, Fortress towers, Gateways, Enigma Chambers and Halls give more Atlas points."
+          "de": "Nimm in der Fortress den kürzesten Weg zum nächsten Story-Ziel und hol unterwegs nur die Karten mit Symbol mit.",
+          "en": "In the Fortress, take the shortest path to the next story objective and only pick up the maps with icons on the way."
         }
       ]
     },
@@ -615,15 +625,15 @@
           },
           "kind": "main",
           "beginner": {
-            "de": "Der Atlasbaum verändert alle Karten: mehr Waystones, mehr seltene Monster, mehr Loot. Seit 0.5 kann er komplett ausgebaut werden (über 300 Knoten). Deshalb gibt es keinen Respec mehr. Bei Knoten mit mehreren Optionen kannst du die Option jederzeit wechseln. Seit 0.5.5 bekommst du eine Meldung, wenn neue Atlaspunkte da sind.",
-            "en": "The Atlas tree changes all your maps: more Waystones, more rare monsters, more loot. Since 0.5 it can be fully completed (over 300 nodes), which is why there's no respec anymore. For nodes with multiple options, you can switch the option at any time. Since 0.5.5 you get a notification when new Atlas points are available."
+            "de": "Der Atlasbaum verändert alle Karten: mehr Waystones, mehr seltene Monster, mehr Loot. Seit 1.0 ist er deutlich kleiner und mit 75 Punkten komplett ausgebaut. Manche Knoten, die Karten schwerer machen, sind jetzt Wahlknoten. Bei Knoten mit mehreren Optionen kannst du die Option jederzeit wechseln.",
+            "en": "The Atlas tree changes all your maps: more Waystones, more rare monsters, more loot. Since 1.0 it is much smaller and fully allocated with 75 points. Some nodes that make maps harder are now choice nodes. For nodes with multiple options, you can switch the option at any time."
           }
         },
         {
           "id": "atlas-tree-side",
           "text": {
-            "de": "Für die Nebenbäume (Breach, Delirium, Ritual, Abyss, Fate of the Vaal) schließt du Karten mit der Mechanik rund um deren Hub ab. Der jeweilige Pinnacle-Boss gibt 6 weitere Punkte.",
-            "en": "For the side trees (Breach, Delirium, Ritual, Abyss, Fate of the Vaal), complete maps with that mechanic around its hub. Each pinnacle boss gives 6 more points."
+            "de": "Für die Nebenbäume (Breach, Delirium, Ritual, Abyss, Fate of the Vaal) schließt du Karten mit der Mechanik rund um deren Hub ab. Der jeweilige Pinnacle-Boss gibt 3 weitere Punkte (Expedition ausgenommen).",
+            "en": "For the side trees (Breach, Delirium, Ritual, Abyss, Fate of the Vaal), complete maps with that mechanic around its hub. Each pinnacle boss gives 3 more points (Expedition excluded)."
           },
           "kind": "tip",
           "beginner": {
@@ -737,8 +747,8 @@
           "kind": "main",
           "mechanic": "trial-sekhemas",
           "beginner": {
-            "de": "Im Trial of the Sekhemas zählt nicht dein Leben, sondern deine Honour: Treffer ziehen Honour ab, bei 0 ist der Lauf gescheitert. Das ist kein Tod und kostet keine Erfahrung. Sammle Relics mit Honour Resistance (maximal 90 %), dann wird der Trial viel leichter. Dein Runic Ward wird seit 0.5 zur Start-Honour addiert, und am Eingang steht jetzt eine Reforging Bench für Relics.",
-            "en": "In the Trial of the Sekhemas, your Honour matters, not your Life: hits drain Honour, and at 0 the run fails. That's not a death and costs no experience. Collect Relics with Honour Resistance (max 90%) and the Trial gets much easier. Since 0.5, your Runic Ward is added to your starting Honour, and there's now a Reforging Bench for Relics at the entrance."
+            "de": "Im Trial of the Sekhemas zählt nicht dein Leben, sondern deine Honour: Treffer ziehen Honour ab, bei 0 ist der Lauf gescheitert. Das ist kein Tod und kostet keine Erfahrung. Sammle Relics mit Honour Resistance (maximal 90 %), dann wird der Trial viel leichter. Seit 1.0 kostet auch Schaden an deinem Ward Honour. Am Eingang steht jetzt eine Forgemaster's Bench für Relics.",
+            "en": "In the Trial of the Sekhemas, your Honour matters, not your Life: hits drain Honour, and at 0 the run fails. That's not a death and costs no experience. Collect Relics with Honour Resistance (max 90%) and the Trial gets much easier. Since 1.0, damage dealt to your Ward also costs Honour. There's a Forgemaster's Bench for Relics at the entrance."
           }
         },
         {
@@ -901,16 +911,6 @@
           },
           "kind": "side",
           "optional": true
-        },
-        {
-          "id": "mech-forbidden-rites",
-          "text": {
-            "de": "Nur in der Forbidden-Rites-Liga: Sacred Blooms aus Ritual-Belohnungen legen den Viridian Wildwood über eine Gruppe von Karten. Sammle dort Wisps, um die Monster der Karte stärker und lohnender zu machen.",
-            "en": "Forbidden Rites league only: Sacred Blooms from Ritual rewards lay the Viridian Wildwood over a group of maps. Collect Wisps there to make the map's monsters stronger and more rewarding."
-          },
-          "kind": "side",
-          "optional": true,
-          "mechanic": "liga-mechanik"
         }
       ],
       "tips": [
@@ -1075,26 +1075,6 @@
           }
         },
         {
-          "id": "origin-fortress-complete",
-          "text": {
-            "de": "Für die restlichen Atlaspunkte: Besiege den Arbiter of Divinity mit einem Nicht-Quest-Origin-Core. Seit 0.5.5 schließt das sofort die komplette Precursor Fortress ab.",
-            "en": "For the remaining Atlas points: defeat the Arbiter of Divinity with a non-quest Origin Core. Since 0.5.5 this instantly completes the entire Precursor Fortress."
-          },
-          "kind": "reward",
-          "reward": {
-            "type": "other",
-            "label": {
-              "de": "Ganze Precursor Fortress abgeschlossen (alle Atlas-Passivpunkte der Fortress)",
-              "en": "Entire Precursor Fortress completed (all Fortress Atlas passive points)"
-            },
-            "permanent": true
-          },
-          "beginner": {
-            "de": "Weitere Origin Cradles und Sparks findest du in Matriarch Halls und Patriarch Halls außerhalb der Fortress. Seit 0.5.5 können diese näher an der Ziggurat Refuge erscheinen. Die Quest-Version des Cores schließt seit 0.5.5 keinen Fortress-Abschnitt mehr ab.",
-            "en": "You'll find more Origin Cradles and Sparks in Matriarch Halls and Patriarch Halls outside the Fortress. Since 0.5.5 these can spawn closer to the Ziggurat Refuge. Since 0.5.5, the quest version of the Core no longer completes any Fortress section."
-          }
-        },
-        {
           "id": "origin-citadels",
           "text": {
             "de": "Suche nach der Storyline Citadels (Iron, Copper und Stone Citadel) auf dem Atlas. Ihre Bosse droppen Crisis Fragments für die Farm-Version des Arbiter of Ash.",
@@ -1115,8 +1095,8 @@
           "en": "Since 0.5.5, the Arbiter of Divinity has Lightning Resistance and Fire vulnerability instead of resistance to all elements."
         },
         {
-          "de": "Jede Liga-Mechanik hat zusätzlich eigene Pinnacle-Bosse mit Quest- und Farm-Version. Sie geben je 6 Punkte für den jeweiligen Nebenbaum.",
-          "en": "Each league mechanic also has its own pinnacle bosses with a quest and a farm version. Each gives 6 points for that mechanic's side tree."
+          "de": "Jede Liga-Mechanik hat zusätzlich eigene Pinnacle-Bosse mit Quest- und Farm-Version. Sie geben seit 1.0 je 3 Punkte (vorher 6) für den jeweiligen Nebenbaum.",
+          "en": "Each league mechanic also has its own pinnacle bosses with a quest and a farm version. Since 1.0 each gives 3 points (previously 6) for that mechanic's side tree."
         }
       ]
     }

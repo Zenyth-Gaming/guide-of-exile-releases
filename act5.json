@@ -1,0 +1,73 @@
+{
+  "id": "act5",
+  "order": 5,
+  "name": {
+    "de": "Akt 5",
+    "en": "Act 5"
+  },
+  "title": {
+    "de": "Rückkehr nach Oriath (Coming soon)",
+    "en": "Return to Oriath (coming soon)"
+  },
+  "levelRange": [
+    54,
+    65
+  ],
+  "summary": {
+    "de": "Neu in Version 1.0: Du kehrst nach Oriath zurück, eine einst große Stadt, die von Krieg, Verderbnis und Schrecken zerstört ist. Während der Twilight Order und die Beast Wraeclast bedrohen, kämpfst du dich durch die gefallenen Stadtviertel und brichst die Verteidigung, um den Weg für einen Großangriff frei zu machen. Akt 5 und 6 haben zusammen 24 neue Gebiete und 18 neue Bosse. Der Stufenbereich ist vorläufig geschätzt. Akt 5 beginnt nach Akt 4 in Kingsmarch, die Interludes gibt es seit 1.0 nicht mehr. Laut GGG wurden die Inhalte der Interludes an andere Stellen im Spiel verschoben.",
+    "en": "New in version 1.0: you return to Oriath, a once-great city ravaged by war, corruption and horrors. With the Twilight Order and the Beast threatening Wraeclast, you carve a path through the city's fallen districts and breach its defences to pave the way for a full-scale assault. Acts 5 and 6 add 24 new areas and 18 new bosses in total. The level range is a provisional estimate. Act 5 begins after Act 4 in Kingsmarch; the Interludes no longer exist since 1.0. According to GGG, the Interludes' content has been moved elsewhere in the game."
+  },
+  "checklist": [
+    {
+      "de": "Coming soon: Checkliste mit Belohnungen, Passivpunkten und Bossen folgt nach den Patchnotes.",
+      "en": "Coming soon: a checklist with rewards, passive points and bosses follows after the patch notes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GGG: Path of Exile 2 Reveals New Shadow Class, Complete Campaign, and Conquerors of Wraeclast League",
+      "url": "https://www.pathofexile.com/forum/view-thread/4013917",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "GGG: Path of Exile 2 1.0 Full Release FAQ",
+      "url": "https://pathofexile2.com/community/post/93",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "GGG: Content Update 1.0.0 — Path of Exile 2: Full Release (Patch Notes)",
+      "url": "https://pathofexile2.com/community/post/683",
+      "checked": "2026-12-08"
+    }
+  ],
+  "zones": [
+    {
+      "id": "oriath",
+      "name": "Oriath",
+      "nameDe": "Oriath",
+      "areaId": null,
+      "town": false,
+      "waypoint": false,
+      "steps": [
+        {
+          "id": "act5-overview",
+          "kind": "tip",
+          "text": {
+            "de": "Bekannt ist bisher: Der Weg führt durch die Slums (twisted slums), verlassene Adelsanwesen (noble estates), das entweihte Tempelviertel (temple district) und eine große Arena (grand arena).",
+            "en": "Known so far: the route leads through the twisted slums, abandoned noble estates, the desecrated temple district and a grand arena."
+          }
+        },
+        {
+          "id": "act5-coming-soon",
+          "kind": "tip",
+          "text": {
+            "de": "Coming soon: Die genaue Route, Belohnungen und Bosse trage ich ein, sobald die 1.0-Patchnotes und der Release (11.12.2026) da sind.",
+            "en": "Coming soon: the exact route, rewards and bosses will be added once the 1.0 patch notes and the release (11 Dec 2026) are out."
+          }
+        }
+      ],
+      "tips": []
+    }
+  ],
+  "bosses": []
+}

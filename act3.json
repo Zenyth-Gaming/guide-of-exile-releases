@@ -14,8 +14,8 @@
     42
   ],
   "summary": {
-    "de": "Akt 3 führt dich durch den Dschungel von Utzaal: Mit Alva suchst du in Vaal-Ruinen, Maschinenhallen und überfluteten Städten nach dem Wissen der Vaal und reist am Ende durch ein Zeitportal in die Vergangenheit, kurz vor die Katastrophe. Hier holst du deinen zweiten Aufstieg in der Trial of Chaos, +30 Spirit, +10 % Feuerresistenz, die Reforging Bench und über ein Buch (Silverfist) und ein Opfer (Aggorat) insgesamt +4 Weapon-Set-Punkte. Akt-Boss ist Doryani in den Black Chambers.",
-    "en": "Act 3 takes you through the jungle of Utzaal: together with Alva you search Vaal ruins, machine halls and flooded cities for the knowledge of the Vaal, and at the end you travel through a time portal into the past, shortly before the cataclysm. Here you get your second Ascendancy in the Trial of Chaos, +30 Spirit, +10% Fire Resistance, the Reforging Bench, and a total of +4 Weapon Set points from a book (Silverfist) and a sacrifice (Aggorat). The act boss is Doryani in the Black Chambers."
+    "de": "Akt 3 führt dich durch den Dschungel von Utzaal: Mit Alva suchst du in Vaal-Ruinen, Maschinenhallen und überfluteten Städten nach dem Wissen der Vaal und reist am Ende durch ein Zeitportal in die Vergangenheit, kurz vor die Katastrophe. Hier holst du deinen zweiten Aufstieg in der Trial of Chaos, +30 Spirit, +10 % Feuerresistenz, die Forgemaster's Bench und über ein Buch (Silverfist) und ein Opfer (Aggorat) insgesamt +4 Weapon-Set-Punkte. Akt-Boss ist Doryani in den Black Chambers.",
+    "en": "Act 3 takes you through the jungle of Utzaal: together with Alva you search Vaal ruins, machine halls and flooded cities for the knowledge of the Vaal, and at the end you travel through a time portal into the past, shortly before the cataclysm. Here you get your second Ascendancy in the Trial of Chaos, +30 Spirit, +10% Fire Resistance, the Forgemaster's Bench, and a total of +4 Weapon Set points from a book (Silverfist) and a sacrifice (Aggorat). The act boss is Doryani in the Black Chambers."
   },
   "recommended": {
     "level": 42,
@@ -28,8 +28,8 @@
   },
   "checklist": [
     {
-      "de": "Permanente Boni: Mighty Silverfist (+2 Weapon-Set-Punkte), Sacrificial Heart in Aggorat (+2), Ignagduk (+30 Spirit + Uncut Spirit Gem), Blackjaw (+10 % Feuerresistenz), Servis Giftwahl (permanent!), Mektul → Reforging Bench.",
-      "en": "Permanent bonuses: Mighty Silverfist (+2 Weapon Set points), Sacrificial Heart in Aggorat (+2), Ignagduk (+30 Spirit + Uncut Spirit Gem), Blackjaw (+10% Fire Resistance), Servi's venom choice (permanent!), Mektul → Reforging Bench."
+      "de": "Permanente Boni: Mighty Silverfist (+2 Weapon-Set-Punkte), Sacrificial Heart in Aggorat (+2), Ignagduk (+30 Spirit + Uncut Spirit Gem), Blackjaw (+10 % Feuerresistenz), Servis Giftwahl (permanent!), Mektul → Forgemaster's Bench.",
+      "en": "Permanent bonuses: Mighty Silverfist (+2 Weapon Set points), Sacrificial Heart in Aggorat (+2), Ignagduk (+30 Spirit + Uncut Spirit Gem), Blackjaw (+10% Fire Resistance), Servi's venom choice (permanent!), Mektul → Forgemaster's Bench."
     },
     {
       "de": "Trial of Chaos (Eingang in den Chimeral Wetlands, Schlüssel Chimeral Inscribed Ultimatum von Xyclucian) gibt Aufstiegspunkte 3–4 bzw. deinen Aufstieg, falls du die Sekhemas in Akt 2 ausgelassen hast.",
@@ -251,8 +251,8 @@
           "optional": true,
           "verified": false,
           "beginner": {
-            "de": "Die Ancient Beacons gehören zur Nebenquest „Ancient Beacons“: Du besiegst die Monster um ein Vaal-Leuchtfeuer, um sie ihm zu opfern. Laut Leveling-Guide öffnen die Beacons aus Akt 3 und den Interludes gemeinsam ein Portal zu den Vaal Ruins. Für die Story ist das nicht nötig.",
-            "en": "The Ancient Beacons belong to the side quest “Ancient Beacons”: you defeat the monsters around a Vaal beacon to sacrifice them to it. According to a leveling guide, the beacons from Act 3 and the Interludes together open a portal to the Vaal Ruins. Not needed for the story."
+            "de": "Die Ancient Beacons gehören zur Nebenquest „Ancient Beacons“: Du besiegst die Monster um ein Vaal-Leuchtfeuer, um sie ihm zu opfern. Laut einem 0.5.5-Leveling-Guide öffneten die Beacons aus Akt 3 und den Interludes gemeinsam ein Portal zu den Vaal Ruins. Da es die Interludes in 1.0 nicht mehr gibt, ist offen, wie das jetzt funktioniert. Für die Story ist das nicht nötig.",
+            "en": "The Ancient Beacons belong to the side quest “Ancient Beacons”: you defeat the monsters around a Vaal beacon to sacrifice them to it. According to a 0.5.5 leveling guide, the beacons from Act 3 and the Interludes together opened a portal to the Vaal Ruins. Since the Interludes no longer exist in 1.0, it is unclear how this works now. Not needed for the story."
           }
         },
         {
@@ -1203,8 +1203,8 @@
       ],
       "tips": [
         {
-          "de": "Hast du die Reforging Bench schon mit einem anderen Charakter freigeschaltet, kannst du Mektul laut Leveling-Guide überspringen (nicht von zweiter Quelle bestätigt).",
-          "en": "If you've already unlocked the Reforging Bench on another character, you can skip Mektul according to a leveling guide (not confirmed by a second source)."
+          "de": "Hast du die Forgemaster's Bench schon mit einem anderen Charakter freigeschaltet, kannst du Mektul laut Leveling-Guide überspringen (nicht von zweiter Quelle bestätigt).",
+          "en": "If you've already unlocked the Forgemaster's Bench on another character, you can skip Mektul according to a leveling guide (not confirmed by a second source)."
         },
         {
           "de": "Mektul hat laut poe2db 75 % Feuer- und -30 % Kälteresistenz: Kälte-Builds haben es hier leichter, reine Feuer-Builds schwerer.",
@@ -1274,22 +1274,22 @@
         {
           "id": "reforging-bench",
           "text": {
-            "de": "Gib Oswald The Hammer of Kamasa. Damit schaltest du die Reforging Bench frei (Quest „Treasures of Utzaal“).",
-            "en": "Give Oswald The Hammer of Kamasa. This unlocks the Reforging Bench (quest “Treasures of Utzaal”)."
+            "de": "Gib Oswald The Hammer of Kamasa. Damit schaltest du die Forgemaster's Bench frei (seit 1.0 so benannt, vorher Reforging Bench; Quest „Treasures of Utzaal“).",
+            "en": "Give Oswald The Hammer of Kamasa. This unlocks the Forgemaster's Bench (renamed in 1.0, formerly Reforging Bench; quest “Treasures of Utzaal”)."
           },
           "kind": "reward",
           "mechanic": "reforge-bench",
           "reward": {
             "type": "other",
             "label": {
-              "de": "Reforging Bench freigeschaltet",
-              "en": "Reforging Bench unlocked"
+              "de": "Forgemaster's Bench freigeschaltet",
+              "en": "Forgemaster's Bench unlocked"
             },
             "permanent": true
           },
           "beginner": {
-            "de": "An der Reforging Bench legst du drei Gegenstände gleicher Art (z. B. drei Ringe oder drei Kerne) hinein und erhältst einen zufälligen neuen. So wird Beute, die du sonst verkaufen würdest, noch nützlich.",
-            "en": "At the Reforging Bench you put in three items of the same kind (e.g. three rings or three cores) and get a random new one. This way, loot you'd otherwise sell still becomes useful."
+            "de": "An der Forgemaster's Bench legst du drei Gegenstände gleicher Art (z. B. drei Ringe oder drei Kerne) hinein und erhältst einen zufälligen neuen. So wird Beute, die du sonst verkaufen würdest, noch nützlich.",
+            "en": "At the Forgemaster's Bench you put in three items of the same kind (e.g. three rings or three cores) and get a random new one. This way, loot you'd otherwise sell still becomes useful."
           }
         },
         {
