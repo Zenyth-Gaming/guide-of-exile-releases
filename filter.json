@@ -1,5 +1,5 @@
 {
- "_hinweis": "Regeln von oben nach unten; im Spiel gewinnt der erste passende Block. Preise in Exalted Orbs, skaliert mit phaseSettings.priceFactor und der Strenge in der App (0 = 0,25x … 4 = 4x). Preisregeln gelten nur für die genannten Klassen; Items anderer Klassen fallen sicher zu den späteren Regeln durch. Stile: label = Name in der App (de/en). sound = eingebauter Spielsound [1..16, Lautstärke 0..300]; customSound = [\"goe:<id>\", Lautstärke] für einen mitgelieferten Sound der App (app/sounds.mjs). In der App kann jeder Stil geändert werden (Farben, Größe, Sound, Lichtstrahl, Minimap-Icon); diese Änderungen liegen in der config des Spielers und überleben Inhalts-Updates. Seit App 0.4.5: match darf bei static-Regeln eine Liste sein (ein Block pro Eintrag); areaLevel (\"<= 64\", \">= 15\") schränkt eine Regel innerhalb der Phase weiter ein; baseTypeContains schreibt BaseType ohne == (Teilname, z. B. \"Lesser\"). Der Spieler kann in der App jede Regel pro Phase an- und ausschalten (config filter.rulePhases), die Preisschwelle pro Phase ändern (filter.priceFactors) und eigene Ausnahmen für einzelne Items anlegen (filter.custom); deshalb Regel-IDs stabil halten. Analyse der 1.0-Regeln: Claude Doc 'Lootfilter 1.0: Was in welcher Phase sichtbar ist'.",
+ "_hinweis": "Regeln von oben nach unten; im Spiel gewinnt der erste passende Block. Preise in Exalted Orbs, skaliert mit phaseSettings.priceFactor und der Strenge in der App (0 = 0,25x … 4 = 4x). Preisregeln gelten nur für die genannten Klassen; Items anderer Klassen fallen sicher zu den späteren Regeln durch. Stile: label = Name in der App (de/en). sound = eingebauter Spielsound [1..16, Lautstärke 0..300]; Sounds wie NeverSink/FilterBlade (Lenny 11.12.: Standard-Spielsounds, eigene App-Sounds aus): 6 = Top-Drop, 1 = sehr wertvoll, 2 = wertvoll (Currency, Gems, Fragmente), 3 = Uniques/Chance/Unbekanntes, 4 = Waystones, 5 = hohe Waystones, alle mit Lautstärke 300. In der App kann jeder Stil geändert werden (Farben, Größe, Sound, Lichtstrahl, Minimap-Icon); diese Änderungen liegen in der config des Spielers und überleben Inhalts-Updates. Seit App 0.4.5: match darf bei static-Regeln eine Liste sein (ein Block pro Eintrag); areaLevel (\"<= 64\", \">= 15\") schränkt eine Regel innerhalb der Phase weiter ein; baseTypeContains schreibt BaseType ohne == (Teilname, z. B. \"Lesser\"). Der Spieler kann in der App jede Regel pro Phase an- und ausschalten (config filter.rulePhases), die Preisschwelle pro Phase ändern (filter.priceFactors) und eigene Ausnahmen für einzelne Items anlegen (filter.custom); deshalb Regel-IDs stabil halten. Analyse der 1.0-Regeln: Claude Doc 'Lootfilter 1.0: Was in welcher Phase sichtbar ist'. Uniques: billige werden ab Strenge 2 in allen Phasen ausgeblendet (Lenny 11.12.). cautiousUntil = Ligastart + 24 h (Start 11.12. 19:00 UTC); bis dahin gilt nur als billig, was unter cautiousFactor x der untersten Stufe liegt, Grenzfälle bleiben sichtbar. cheapMinListings = nur bei genug Angeboten auf poe.ninja, sonst bleibt es normal sichtbar.",
  "phaseSettings": {
   "campaign-early": {
    "priceFactor": 0.2
@@ -99,8 +99,8 @@
     13
    ],
    "sound": [
-    3,
-    250
+    1,
+    300
    ],
    "beam": "Brown",
    "icon": [
@@ -136,6 +136,10 @@
     2,
     "Brown",
     "Star"
+   ],
+   "sound": [
+    3,
+    300
    ]
   },
   "currency-s": {
@@ -225,7 +229,7 @@
    ],
    "sound": [
     2,
-    250
+    300
    ],
    "beam": "Yellow",
    "beamTemp": true,
@@ -260,6 +264,10 @@
     2,
     "Yellow",
     "Circle"
+   ],
+   "sound": [
+    2,
+    300
    ]
   },
   "currency": {
@@ -323,6 +331,10 @@
     1,
     "Cyan",
     "Triangle"
+   ],
+   "sound": [
+    2,
+    300
    ]
   },
   "waystone-high": {
@@ -347,8 +359,8 @@
     170
    ],
    "sound": [
-    4,
-    250
+    5,
+    300
    ],
    "beam": "White",
    "icon": [
@@ -382,6 +394,10 @@
     2,
     "White",
     "Square"
+   ],
+   "sound": [
+    4,
+    300
    ]
   },
   "endgame": {
@@ -411,6 +427,10 @@
     1,
     "Purple",
     "Hexagon"
+   ],
+   "sound": [
+    2,
+    300
    ]
   },
   "rare-jewel": {
@@ -550,7 +570,7 @@
    ],
    "sound": [
     4,
-    200
+    300
    ],
    "beam": "Blue",
    "beamTemp": true,
@@ -582,8 +602,8 @@
     40
    ],
    "sound": [
-    7,
-    200
+    3,
+    300
    ],
    "beam": "Pink",
    "icon": [
@@ -612,6 +632,10 @@
     2,
     "Brown",
     "Star"
+   ],
+   "sound": [
+    3,
+    300
    ]
   },
   "chance": {
@@ -637,7 +661,7 @@
    ],
    "sound": [
     3,
-    200
+    300
    ],
    "beam": "Brown",
    "beamTemp": true,
@@ -645,6 +669,79 @@
     1,
     "Brown",
     "Kite"
+   ]
+  },
+  "build-unique": {
+   "label": {
+    "de": "Build: deine Uniques",
+    "en": "Build: your uniques"
+   },
+   "size": 45,
+   "border": [
+    255,
+    150,
+    30
+   ],
+   "background": [
+    60,
+    30,
+    5
+   ],
+   "sound": [
+    3,
+    250
+   ],
+   "beam": "Orange",
+   "icon": [
+    0,
+    "Orange",
+    "Star"
+   ]
+  },
+  "build": {
+   "label": {
+    "de": "Build: deine Basen (magisch/selten)",
+    "en": "Build: your bases (magic/rare)"
+   },
+   "size": 42,
+   "border": [
+    70,
+    200,
+    255
+   ],
+   "background": [
+    10,
+    35,
+    60
+   ],
+   "beam": "Cyan",
+   "beamTemp": true,
+   "icon": [
+    1,
+    "Cyan",
+    "Diamond"
+   ]
+  },
+  "build-base": {
+   "label": {
+    "de": "Build: Basen und Waffenklasse",
+    "en": "Build: bases and weapon class"
+   },
+   "size": 38,
+   "border": [
+    70,
+    200,
+    255
+   ],
+   "background": [
+    12,
+    25,
+    38
+   ],
+   "icon": [
+    2,
+    "Cyan",
+    "Diamond"
    ]
   }
  },
@@ -670,8 +767,8 @@
    "kind": "price",
    "source": "uniqueBases",
    "label": {
-    "de": "Uniques nach Preis (wertvollstes Unique je Basis)",
-    "en": "Uniques by price (most valuable unique per base)"
+    "de": "Uniques nach Preis (billige ausgeblendet, nur bei klaren Preisen; erste 24 h nur sehr billige)",
+    "en": "Uniques by price (cheap ones hidden, only with clear prices; first 24 h only very cheap)"
    },
    "match": {
     "rarity": [
@@ -694,10 +791,16 @@
    ],
    "cheapStyle": "unique-low",
    "hideBelow": [
+    "campaign-early",
+    "campaign-late",
+    "maps-early",
     "maps-mid",
     "maps-late"
    ],
-   "hideMinStrictness": 4
+   "hideMinStrictness": 2,
+   "cheapMinListings": 20,
+   "cautiousUntil": "2026-12-12T19:00:00Z",
+   "cautiousFactor": 0.5
   },
   {
    "id": "unique",
