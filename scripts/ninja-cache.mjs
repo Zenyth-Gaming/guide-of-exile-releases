@@ -38,17 +38,20 @@ async function get(path) {
 // overviews may come without `core`; then the rates of the Currency exchange
 // overview of the same league are used (both are quoted in the league's
 // primary currency).
-export function parse(json, kind, fallbackCore = null) {
+// `change`: poe.ninja's price trend over its sparkline (about 7 days, in %),
+// `cat`: the overview type; both feed the app's market radar.
+const trend = l => { const c = (l.sparkline ?? l.sparkLine)?.totalChange; return Number.isFinite(c) ? { change: Math.round(c * 10) / 10 } : {}; };
+export function parse(json, kind, fallbackCore = null, type = null) {
   const exPerDiv = (json?.core ?? fallbackCore)?.rates?.exalted;
   if (!Number.isFinite(exPerDiv) || !Array.isArray(json?.lines)) return [];
   const r = x => Math.round(x * 1000) / 1000;
   if (kind === 'unique') {
     return json.lines.filter(l => typeof l.name === 'string' && typeof l.baseType === 'string' && Number.isFinite(l.primaryValue))
-      .map(l => ({ name: l.name, baseType: l.baseType, ex: r(l.primaryValue * exPerDiv), listings: l.listingCount ?? 0, ...(l.corrupted ? { corrupted: true } : {}) }));
+      .map(l => ({ name: l.name, baseType: l.baseType, ex: r(l.primaryValue * exPerDiv), listings: l.listingCount ?? 0, ...(l.corrupted ? { corrupted: true } : {}), ...trend(l), ...(type ? { cat: type } : {}) }));
   }
   const names = new Map([...(json.items ?? []), ...(json.core?.items ?? [])].map(i => [i.id, i.name]));
   return json.lines.filter(l => names.has(l.id) && Number.isFinite(l.primaryValue))
-    .map(l => ({ name: names.get(l.id), ex: r(l.primaryValue * exPerDiv), listings: Math.round(l.volumePrimaryValue ?? 0) }));
+    .map(l => ({ name: names.get(l.id), ex: r(l.primaryValue * exPerDiv), listings: Math.round(l.volumePrimaryValue ?? 0), ...trend(l), ...(type ? { cat: type } : {}) }));
 }
 
 async function league(id) {
@@ -59,12 +62,12 @@ async function league(id) {
     try {
       const json = await get(`exchange/current/overview?${q(t)}`);
       if (t === 'Currency') core = json?.core ?? null;
-      exchange.push(...parse(json, 'exchange'));
+      exchange.push(...parse(json, 'exchange', null, t));
     } catch (e) { errors.push(e.message); }
     await sleep(PAUSE_MS);
   }
   for (const t of UNIQUE_TYPES) {
-    try { uniques.push(...parse(await get(`stash/current/item/overview?${q(t)}`), 'unique', core)); } catch (e) { errors.push(e.message); }
+    try { uniques.push(...parse(await get(`stash/current/item/overview?${q(t)}`), 'unique', core, t)); } catch (e) { errors.push(e.message); }
     await sleep(PAUSE_MS);
   }
   return { uniques, exchange, errors };
