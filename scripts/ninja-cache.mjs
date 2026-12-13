@@ -42,7 +42,11 @@ async function get(path) {
 // `cat`: the overview type; both feed the app's market radar.
 const trend = l => { const c = (l.sparkline ?? l.sparkLine)?.totalChange; return Number.isFinite(c) ? { change: Math.round(c * 10) / 10 } : {}; };
 export function parse(json, kind, fallbackCore = null, type = null) {
-  const exPerDiv = (json?.core ?? fallbackCore)?.rates?.exalted;
+  // Exalted Orbs per unit of poe.ninja's primary currency. The primary has
+  // changed (divine before 1.0, chaos at launch, exalted since 2026-12-12);
+  // with exalted as primary, rates has no exalted entry and the factor is 1.
+  const core = json?.core ?? fallbackCore;
+  const exPerDiv = core?.primary === 'exalted' ? 1 : core?.rates?.exalted;
   if (!Number.isFinite(exPerDiv) || !Array.isArray(json?.lines)) return [];
   const r = x => Math.round(x * 1000) / 1000;
   if (kind === 'unique') {
