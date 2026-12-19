@@ -1,0 +1,31 @@
+{
+ "format": 1,
+ "source": "poe.ninja",
+ "generatedAt": 1797699882863,
+ "leagues": [
+  {
+   "id": "Conquerors of Wraeclast",
+   "name": "Conquerors of Wraeclast",
+   "file": "conquerors-of-wraeclast.json",
+   "uniques": 786,
+   "exchange": 666,
+   "errors": 0
+  },
+  {
+   "id": "HC Conquerors of Wraeclast",
+   "name": "HC Conquerors of Wraeclast",
+   "file": "hc-conquerors-of-wraeclast.json",
+   "uniques": 572,
+   "exchange": 478,
+   "errors": 0
+  },
+  {
+   "id": "Standard",
+   "name": "Standard",
+   "file": "standard.json",
+   "uniques": 0,
+   "exchange": 28,
+   "errors": 0
+  }
+ ]
+}
